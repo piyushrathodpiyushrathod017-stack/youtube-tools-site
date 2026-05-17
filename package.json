@@ -1,0 +1,7 @@
+{
+  "name": "youtube-tools-site",
+  "version": "1.0.0",
+  "scripts": {
+    "deploy": "powershell -ExecutionPolicy Bypass -File deploy.ps1"
+  }
+}
