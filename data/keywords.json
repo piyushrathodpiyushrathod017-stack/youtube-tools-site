@@ -1,0 +1,36 @@
+{
+  "niches": {
+    "gaming": {
+      "keywords": ["fortnite", "minecraft", "valorant", "gta", "cod", "call of duty", "warzone", "roblox", "genshin", "apex legends", "league of legends", "dota", "csgo", "overwatch", "pubg", "free fire", "clash royale", "minecraft", "terraria", "terraria"],
+      "suggestions": ["fortnite gameplay", "minecraft build", "valorant aim guide", "gta 5 funny moments", "cod warzone highlights", "roblox obby", "genshin impact walkthrough", "apex legends tips", "gaming highlights", "funny gaming moments", "best plays", "epic fails", "pro gameplay", "esports highlights", "gaming montage"]
+    },
+    "tech": {
+      "keywords": ["ai", "artificial intelligence", "chatgpt", "software", "apps", "technology", "computer", "laptop", "phone", "gadget", "programming", "coding", "developer", "web development", "app development", "tech review", "gadget review", "ai tools", "productivity"],
+      "suggestions": ["tech review 2025", "best ai tools", "chatgpt alternatives", "productivity apps", "programming tutorial", "coding for beginners", "tech tips and tricks", "new technology", "innovation", "digital transformation", "future tech", "tech news", "gadgets 2025", "best software", "useful apps"]
+    },
+    "education": {
+      "keywords": ["study", "learning", "exam", "tutor", "tutorial", "course", "college", "university", "school", "math", "science", "physics", "chemistry", "biology", "history", "english", "language", "programming", "computer science"],
+      "suggestions": ["study tips", "exam preparation", "tutorial videos", "online learning", "free courses", "study motivation", "exam tips", "math help", "science experiments", "history facts", "language learning", "programming tutorial", "study with me", "educational content", "learn new skills"]
+    },
+    "entertainment": {
+      "keywords": ["funny", "comedy", "prank", "challenge", "vlog", "reaction", "roast", "storytime", "dance", "sing", "music", "skit", "parody", "satire", "humor", "memes", "trending", "viral", "tiktok"],
+      "suggestions": ["funny video", "comedy skit", "prank compilation", "challenge video", "daily vlog", "reaction video", "dance video", "music cover", "roast video", "storytime", "funny moments", "viral video", "trending content", "entertainment", "comedy gold"]
+    },
+    "music": {
+      "keywords": ["music", "song", "singer", "rapper", "producer", "beat", "instrument", "guitar", "piano", "drums", "vocals", "mixing", "mastering", "studio", "album", "single", "lyrics", "melody", "harmony"],
+      "suggestions": ["music video", "song cover", "original song", "music production", "beat making", "guitar cover", "piano tutorial", "singing tutorial", "music theory", "mixing tips", "lyrics video", "music composition", "indie music", "new release", "musician journey"]
+    },
+    "lifestyle": {
+      "keywords": ["fitness", "workout", "gym", "health", "diet", "food", "recipe", "travel", "fashion", "beauty", "skincare", "makeup", "lifestyle", "motivation", "mindset", "success", "business", "entrepreneur", "money"],
+      "suggestions": ["fitness routine", "workout tips", "healthy recipe", "travel vlog", "fashion tips", "beauty routine", "skincare routine", "makeup tutorial", "motivation speech", "success story", "business tips", "money advice", "lifestyle vlog", "day in my life", "transformation"]
+    },
+    "food": {
+      "keywords": ["food", "cooking", "recipe", "restaurant", "food review", "mukbang", "baking", "dessert", "healthy food", "fast food", "homemade", "chef", "kitchen", "ingredients", "meal prep", "foodie", "yummy", "delicious"],
+      "suggestions": ["recipe tutorial", "food review", "mukbang", "cooking video", "baking tutorial", "healthy meals", "food tour", "restaurant review", "homemade cooking", "foodie", "delicious food", "meal prep", "cooking tips", "food hack", "recipe ideas"]
+    },
+    "shorts": {
+      "keywords": ["shorts", "tips", "facts", "hacks", "tutorial", "quick", "easy", "simple", "trick", "how to", "life hack", "useful", "interesting", "amazing", "wow", "cool", "insane", "mind-blowing"],
+      "suggestions": ["tips and tricks", "interesting facts", "life hacks", "quick tutorial", "easy how-to", "useful tips", "mind-blowing facts", "amazing tricks", "cool hacks", "simple tricks", "useful hacks", "quick tips", "viral tips", "shorts ideas", "trending shorts"]
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "styles": {
+    "bold": {
+      "name": "Bold & Simple",
+      "format": "ALL CAPS IN BOLD",
+      "description": "Big bold text that grabs attention instantly"
+    },
+    "emoji": {
+      "name": "Emoji Pop",
+      "format": "With emoji 🎉🔥✨",
+      "description": "Fun captions with emoji decorations"
+    },
+    "question": {
+      "name": "Question Hook",
+      "format": "Start with a question? 🤔",
+      "description": "Engage viewers with rhetorical questions"
+    },
+    "callout": {
+      "name": "Callout",
+      "format": "WITHOUT SPACES??!?!",
+      "description": "Dramatic spaced-out text"
+    },
+    "numbered": {
+      "name": "Step by Step",
+      "format": "1. FIRST 2. SECOND 3. THIRD",
+      "description": "Numbered list format for tutorials"
+    },
+    "contrast": {
+      "name": "Contrast",
+      "format": "LOWERcase UPPERCASE",
+      "description": "Mix of case for visual interest"
+    }
+  },
+  "templates": {
+    "intro": [
+      "POV: You finally learn the truth 😱",
+      "Wait for it...",
+      "The moment you've been waiting for...",
+      "This changed EVERYTHING for me 🧠",
+      "POV: You discover this secret 🔐",
+      "Listen carefully... 👀",
+      "This is the content you needed today 💡"
+    ],
+    "body": [
+      "Now here's the thing nobody tells you...",
+      "The secret? It's simple.",
+      "Here's what actually works:",
+      "Let me break it down for you 🧵",
+      "This is your sign ✨",
+      "Don't overcomplicate it.",
+      "Just remember this one thing:",
+      "The key is...",
+      "Why? Because...",
+      "And the best part?",
+      "Here's the real talk...",
+      "Let me be honest with you...",
+      "No cap 🧢",
+      "The algorithm loves this 📈",
+      "This is your sign ⬇️"
+    ],
+    "cta": [
+      "Follow for more tips! 🚀",
+      "Save this for later 📌",
+      "Like if you agree 👍",
+      "Share with a friend! 🤝",
+      "Comment what you think 💬",
+      "Turn on notifications! 🔔",
+      "Next video is even better 👀",
+      "Don't miss out! ⬇️",
+      "Link in bio for more 📥",
+      "Drop a ❤️ if this helped!"
+    ],
+    "transitions": [
+      "But wait... there's more!",
+      "And then...",
+      "Here's where it gets interesting...",
+      "Now... the real problem...",
+      "This is where most people fail.",
+      "So here's the deal...",
+      "The plot twist?",
+      "But there's one catch...",
+      "And that's when...",
+      "That's when I realized..."
+    ]
+  },
+  "timestamps": {
+    "prefixes": ["Time stamps:", "Timestamps:", "⏰ Timestamps:", "⏱️ Key moments:"],
+    "formats": [
+      "0:00 - Intro\n0:15 - Main content\n1:30 - Key tip\n2:00 - CTA",
+      "00:00 Intro\n00:30 The Tip\n01:00 The Secret\n01:30 Outro",
+      "0:00 - Start\n0:45 - The Good Stuff\n1:30 - The Secret\n2:00 - The END"
+    ]
+  },
+  "hashtags": [
+    "#Shorts", "#YouTubeShorts", "#Trending", "#Viral", "#FYP", "#Foryou", "#ShortsFeed", "#Creator", "#ContentCreator", "#YouTube", "#ShortsTrending", "#ViralShorts", "#MustWatch", "#WatchThis", "#ShortsRecommendation"
+  ],
+  "effects": {
+    "pause": ["Wait...", "Hold up...", "Stop...", "Hold on...", "WAIT."],
+    "emphasis": ["THIS.", "THAT.", "REAL.", "TRUE.", "FACT.", "IMPORTANT."],
+    "reveal": ["And that's when...", "Then...", "And then..."]
+  }
+}

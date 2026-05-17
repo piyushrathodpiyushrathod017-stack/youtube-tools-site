@@ -1,0 +1,157 @@
+﻿{
+  "niches": {
+    "gaming": {
+      "templates": [
+        "I CAN'T BELIEVE THIS ${adjective} ${noun} IN ${game}",
+        "THE ${adjective} WAY TO ${verb} IN ${game}",
+        "YOU WON'T BELIEVE WHAT HAPPENED WHEN I ${verb} IN ${game}",
+        "THIS ${game} ${noun} IS ABSOLUTELY ${adjective}",
+        "HOW TO ${verb} LIKE A PRO IN ${game}",
+        "${adjective} ${noun} CHALLENGE IN ${game}",
+        "I TRIED ${verb} IN ${game} AND THIS HAPPENED",
+        "${game} MOMENTS THAT WILL BLOW YOUR MIND",
+        "THE ULTIMATE ${game} ${noun} GUIDE 2025",
+        "DESTROYING ${game} WITH THIS ${adjective} ${noun}",
+        "THIS ${game} TRICK IS ${adjective}",
+        "TOP 10 ${adjective} ${noun} IN ${game}"
+      ],
+      "adjectives": ["INSANE", "CRAZY", "UNBELIEVABLE", "EPIC", "LEGENDARY", "PRO", "IMPOSSIBLE", "SHOCKING", "AMAZING", "MINDBLOWING", "HILARIOUS", "BROKEN", "RIDICULOUS", "PERFECT"],
+      "nouns": ["MOMENT", "STRATEGY", "MOVE", "BUILD", "TACTIC", "COMBO", "MISTAKE", "WIN", "PLAY", "TROLL", "HACK", "GLITCH"],
+      "verbs": ["WIN", "PLAY", "BUILD", "DESTROY", "DOMINATE", "SURVIVE", "COMPLETE", "UNLOCK", "BEAT", "DEFEAT"],
+      "games": ["Fortnite", "Minecraft", "COD Warzone", "GTA 5", "Valorant", "Roblox", "Apex Legends", "Among Us", "Genshin Impact", "FIFA"]
+    },
+    "tech": {
+      "templates": [
+        "I ${verb} ${noun} FOR 30 DAYS AND THIS HAPPENED",
+        "THE ${adjective} TRUTH ABOUT ${noun}",
+        "THIS ${noun} CHANGES EVERYTHING FOR ${audience}",
+        "HOW TO ${verb} YOUR ${noun} IN 2025",
+        "${adjective} ${noun} YOU NEED TO TRY",
+        "I TESTED ${noun} FOR A WEEK - HERE'S WHAT HAPPENED",
+        "THE ${adjective} GUIDE TO ${noun}",
+        "WHY YOUR ${noun} IS NOT WORKING (AND HOW TO FIX IT)",
+        "DON'T BUY ${noun} UNTIL YOU SEE THIS",
+        "THIS ${adjective} ${noun} COULD SAVE YOU HOURS"
+      ],
+      "adjectives": ["SHOCKING", "BEST", "WORST", "HIDDEN", "SECRET", "POWERFUL", "SIMPLE", "GENIUS", "AFFORDABLE", "PROFESSIONAL"],
+      "nouns": ["AI TOOL", "PRODUCTIVITY HACK", "SOFTWARE", "APP", "DEVICE", "GADGET", "EXTENSION", "PLATFORM", "SERVICE", "TECHNOLOGY"],
+      "verbs": ["USED", "TESTED", "SWITCHED TO", "BUILT", "AUTOMATED", "OPTIMIZED", "REPLACED", "TRIED"],
+      "audience": ["CREATORS", "DEVELOPERS", "STUDENTS", "PROFESSIONALS", "ENTREPRENEURS"]
+    },
+    "education": {
+      "templates": [
+        "HOW TO ${verb} ${noun} IN ${time}",
+        "THE ${adjective} WAY TO ${verb} ${noun}",
+        "UNDERSTANDING ${noun} IN ${time} OR LESS",
+        "WHAT NO ONE TELLS YOU ABOUT ${noun}",
+        "MASTER ${noun} IN ${time}",
+        "THE ${adjective} ${noun} EXPLAINED",
+        "LEARN ${noun} FROM SCRATCH - COMPLETE GUIDE",
+        "WHY ${noun} MATTERS FOR YOUR ${audience}",
+        "TOP ${number} ${noun} MISTAKES AND HOW TO AVOID THEM",
+        "BEGINNER'S GUIDE TO ${noun}"
+      ],
+      "adjectives": ["EASIEST", "FASTEST", "SIMPLE", "COMPLETE", "ULTIMATE", "PRACTICAL", "VISUAL", "STEP-BY-STEP", "EFFECTIVE", "PROVEN"],
+      "nouns": ["PHYSICS", "MATHEMATICS", "PROGRAMMING", "HISTORY", "BIOLOGY", "ECONOMICS", "PHILOSOPHY", "PSYCHOLOGY", "CHEMISTRY", "GRAMMAR"],
+      "verbs": ["UNDERSTAND", "MASTER", "LEARN", "APPLY", "SOLVE", "MEMORIZE", "EXPLAIN", "PRACTICE"],
+      "time": ["5 MINUTES", "10 MINUTES", "30 MINUTES", "1 HOUR", "7 DAYS", "30 DAYS", "1 WEEK"],
+      "audience": ["STUDENTS", "BEGINNERS", "LEARNERS", "PROFESSIONALS"],
+      "number": ["5", "7", "10", "15", "20"]
+    },
+    "entertainment": {
+      "templates": [
+        "WHEN ${something} ${happens} ${reaction}",
+        "THE ${adjective} MOMENT WHEN ${something}",
+        "TRYING ${adjective} ${thing} FOR THE FIRST TIME",
+        "REACTING TO ${something}",
+        "${adjective} ${challenge} CHALLENGE WITH ${someone}",
+        "I DID ${something} FOR ${time} AND REGRET NOTHING",
+        "THE ${adjective} ${thing} I'VE EVER DONE",
+        "${something} GONE ${adjective}",
+        "POV: ${scenario}",
+        "SHE SAID ${something} AND I ${reaction}"
+      ],
+      "adjectives": ["FUNNIEST", "CRAZIEST", "MOST EMBARRASSING", "BEST", "WORST", "WEIRDEST", "SCARIEST", "MOST SATISFYING", "AWKWARD", "DRAMATIC"],
+      "things": ["PRANK", "MUKBANG", "VLOG", "CHALLENGE", "EXPERIMENT", "TIKTOK TREND", "FOOD", "TRAVEL", "SHOPPING", "MAKEOVER"],
+      "challenges": ["24 HOUR", "NO SPEAK", "WHISPER", "BLINDFOLD", "SPICY FOOD", "EXTREME"],
+      "someone": ["MY FRIEND", "MY FAMILY", "MY GIRLFRIEND", "MY BOYFRIEND", "STRANGERS", "MY MOM"],
+      "time": ["24 HOURS", "A WEEK", "A MONTH", "24 HOURS STRAIGHT"],
+      "something": ["THE DOORBELL RINGS", "THE SONG DROPS", "THE FOOD ARRIVES", "THE PHONE RINGS", "EVERYTHING GOES WRONG"],
+      "happens": ["at 3 AM", "unexpectedly", "without warning", "in public"],
+      "scenario": ["you're the main character", "life gives you lemons", "you have 1 minute to impress", "everything goes according to plan"],
+      "reaction": ["IMMEDIATELY REGRET IT", "YOU WON'T BELIEVE WHAT HAPPENS NEXT", "I LOSE IT", "CHAOS ENSUES", "IT'S PURE GOLD"]
+    },
+    "music": {
+      "templates": [
+        "HOW TO ${verb} ${noun} LIKE A PRO",
+        "THE ${adjective} ${noun} TUTORIAL 2025",
+        "I ${verb} ${noun} AND THE ${reaction}",
+        "TOP 10 ${adjective} ${plural_noun} FOR ${audience}",
+        "LEARN TO ${verb} ${noun} IN ${time}",
+        "THIS ${adjective} ${noun} WILL ${effect} YOUR ${audience}",
+        "MASTER ${noun} IN ${time} OR LESS",
+        "THE ${adjective} GUIDE TO ${noun}",
+        "FROM ${beginner} TO ${expert}: THE ${noun} JOURNEY"
+      ],
+      "adjectives": ["BEST", "SIMPLEST", "EASIEST", "COMPLETE", "ULTIMATE", "ADVANCED", "BEGINNER-FRIENDLY", "PROFESSIONAL"],
+      "nouns": ["MIX", "BEAT", "MELODY", "CHORD PROGRESSION", "SOUND DESIGN", "VOCAL MIXING", "MASTERING", "SONGWRITING", "IMPROVISATION", "RHYTHM"],
+      "plural_noun": ["BEATS", "MIXING TIPS", "VOCAL TRICKS", "SOUNDS", "EFFECTS", "PLUGINS"],
+      "verbs": ["MIX", "MASTER", "PRODUCE", "RECORD", "WRITE", "IMPROVISE", "ARRANGE", "COMPOSE"],
+      "audience": ["PRODUCERS", "BEATMAKERS", "SINGERS", "SONGWRITERS", "MUSICIANS", "BEGINNERS"],
+      "time": ["10 MINUTES", "30 MINUTES", "1 HOUR", "7 DAYS"],
+      "reaction": ["RESULT IS AMAZING", "OUTCOME IS SURPRISING", "EFFECT IS UNREAL", "TRANSFORMATION IS INSANE"],
+      "beginner": ["ZERO EXPERIENCE", "SCRATCH", "A BEGINNER", "ABSOLUTE BASICS"],
+      "expert": ["PRO", "EXPERT LEVEL", "MASTERY", "ADVANCED"],
+      "effect": ["IMPRESS", "ELEVATE", "TRANSFORM", "UPGRADE"]
+    },
+    "lifestyle": {
+      "templates": [
+        "MY ${adjective} ${timeframe} ${routine}: WHAT I ${verb}",
+        "${number} THINGS I LEARNED FROM ${experience}",
+        "THE ${adjective} TRUTH ABOUT ${topic}",
+        "HOW TO ${verb} YOUR ${noun} IN ${time}",
+        "I ${verb} ${activity} FOR ${timeframe} - ${reaction}",
+        "${adjective} ${noun} HACKS THAT ${effect} EVERYTHING",
+        "WHY YOUR ${noun} ISN'T WORKING (THE ${adjective} FIX)",
+        "THE COMPLETE GUIDE TO ${topic} FOR ${audience}"
+      ],
+      "adjectives": ["REALISTIC", "PRODUCTIVE", "MINIMALIST", "HEALTHY", "ORGANIZED", "BALANCED", "MORNING", "EVENING", "SIMPLE", "EFFECTIVE"],
+      "nouns": ["SCHEDULE", "DIET", "WORKOUT", "BUDGET", "CLOSET", "HOME", "LIFE", "MINDSET", "HABITS", "GOALS"],
+      "verbs": ["OPTIMIZE", "IMPROVE", "SIMPLIFY", "ORGANIZE", "TRANSFORM", "BUILD", "CREATE", "MAINTAIN"],
+      "time": ["30 DAYS", "1 WEEK", "1 MONTH", "7 DAYS", "90 DAYS"],
+      "timeframe": ["MORNING", "EVENING", "DAILY", "WEEKLY", "MONTHLY"],
+      "topic": ["PRODUCTIVITY", "MINIMALISM", "HEALTH", "FINANCE", "RELATIONSHIPS", "SELF-CARE"],
+      "experience": ["TRAVELING SOLO", "QUITTING MY JOB", "STARTING A BUSINESS", "MOVING TO A NEW CITY", "30-DAY CHALLENGE"],
+      "activity": ["MEDITATE", "JOURNAL", "WORKOUT", "MEAL PREP", "WAKE UP AT 5 AM"],
+      "reaction": ["LIFE CHANGED", "GAME CHANGER", "NEVER GOING BACK", "BEST DECISION EVER"],
+      "audience": ["BEGINNERS", "PROFESSIONALS", "STUDENTS", "MOMS", "ENTREPRENEURS"],
+      "number": ["5", "7", "10", "3", "15"],
+      "thing": ["HABIT", "TOOL", "APP", "MINDSET SHIFT", "CHANGE"],
+      "effect": ["CHANGES", "IMPROVES", "SIMPLIFIES", "TRANSFORMS", "BOOSTS"]
+    },
+    "food": {
+      "templates": [
+        "HOW TO MAKE ${adjective} ${food} IN ${time}",
+        "THE ${adjective} ${food} RECIPE YOU'LL EVER NEED",
+        "I ${verb} ${food} AND IT TURNED ${adjective}",
+        "${number} ${adjective} ${food} RECIPES FOR ${meal}",
+        "THE ${adjective} ${cooking_method} ${food} CHALLENGE",
+        "FROM ${beginner} TO ${expert}: ${food} EDITION",
+        "WHAT ${number} ${food} ${verb} LIKE - ${reaction}",
+        "THE ${adjective} ${food} HACK EVERY ${audience} NEEDS"
+      ],
+      "adjectives": ["BEST", "EASIEST", "TASTIEST", "HEALTHIEST", "CREAMIEST", "CRISPIEST", "JUICIEST", "PERFECT", "SIMPLE", "AMAZING"],
+      "foods": ["PASTA", "PIZZA", "BURGER", "CAKE", "COOKIES", "SALAD", "SMOOTHIE", "SOUP", "STEAK", "TACOS", "SUSHI", "RAMEN"],
+      "verbs": ["MADE", "COOKED", "BAKED", "GRILLED", "FRIED", "BLENDED", "PREPARED", "WHIPPED UP"],
+      "meal": ["BREAKFAST", "LUNCH", "DINNER", "DESSERT", "SNACK"],
+      "cooking_method": ["AIR FRYER", "OVEN-BAKED", "ONE-POT", "NO-BAKE", "INSTANT POT", "PAN-FRIED"],
+      "time": ["10 MINUTES", "15 MINUTES", "30 MINUTES", "1 HOUR"],
+      "number": ["3", "5", "7", "10"],
+      "audience": ["BEGINNER COOK", "BUSY MOM", "COLLEGE STUDENT", "FOODIE"],
+      "reaction": ["BEST I'VE EVER TASTED", "MIND-BLOWING", "UNEXPECTEDLY AMAZING", "SO EASY"],
+      "ingredient": ["3 INGREDIENTS", "PANTRY STAPLES", "ONE BOWL", "5 BUDGET ITEMS"],
+      "beginner": ["ZERO COOKING SKILLS", "SCRATCH", "NO EXPERIENCE"],
+      "expert": ["GOURMET", "RESTAURANT-QUALITY", "5-STAR"]
+    }
+  }
+}

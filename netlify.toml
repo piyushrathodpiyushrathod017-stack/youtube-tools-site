@@ -1,0 +1,4 @@
+[build]
+  base = "youtube agents"
+  publish = "."
+  command = ""

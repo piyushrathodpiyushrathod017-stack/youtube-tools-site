@@ -1,0 +1,109 @@
+{
+  "hooks": {
+    "controversial": [
+      "Most ${niche} experts are WRONG about ${topic}. Here's why...",
+      "Stop doing ${topic} the ${adjective} way. Do this instead.",
+      "Everyone says ${topic} is ${adjective}. But they're missing this...",
+      "The ${niche} industry doesn't want you to know this about ${topic}.",
+      "Why ${topic} is actually ${opposite}. (Most people won't believe this)",
+      "Here's the ${adjective} truth about ${topic} that changed everything...",
+      "I used to ${verb} ${topic} ${adjective}. Then I learned this.",
+      "The biggest myth about ${topic} - DEBUNKED.",
+      "Most creators fail at ${topic} because of this ONE mistake.",
+      "Stop listening to ${niche} 'experts'. Here's what actually works."
+    ],
+    "curiosity": [
+      "Wait until you see what happens when I ${verb} ${topic}...",
+      "You won't believe what ${niche} creators are doing in 2025.",
+      "This ${adjective} ${topic} trick changed my ${metric} by ${percentage}%.",
+      "The ${adjective} method that ${niche} YouTubers DON'T want you to know.",
+      "What ${number} years of ${niche} taught me about ${topic}...",
+      "This changed everything for my ${niche} channel.",
+      "The ${niche} secret that took me ${timeframe} to learn.",
+      "POV: You just discovered the ${adjective} ${topic} strategy.",
+      "Your ${niche} needs THIS. Here's why...",
+      "The ${adjective} ${topic} breakdown you've been waiting for."
+    ],
+    "howto": [
+      "How to ${verb} ${topic} in ${time} (step by step).",
+      "The ${adjective} way to ${verb} your ${niche} in ${timeframe}.",
+      "How I ${verb} ${topic} with ${number} ${resource} (no ${obstacle}).",
+      "Let me show you exactly how to ${verb} ${topic}...",
+      "The ${step_by_step} to ${verb} ${topic} like a pro.",
+      "How to ${verb} ${topic}: Complete beginner guide.",
+      "Here's my ${adjective} system for ${verb}ing ${topic}...",
+      "The exact process to ${verb} ${topic} in ${time}.",
+      "How to ${verb} ${topic} even if you're a ${beginner}.",
+      "My ${timeframe} ${noun} for ${verb}ing ${topic} - revealed."
+    ],
+    "story": [
+      "I ${verb} ${topic} for ${timeframe} and ${result}. Here's what happened.",
+      "My ${niche} journey: From ${before} to ${after}.",
+      "The day I ${verb} ${topic} changed my ${niche} career forever.",
+      "I almost GAVE UP on ${niche} until this happened...",
+      "The ${adjective} story of how I ${verb} ${topic}.",
+      "6 months ago I was ${before}. Now look at me.",
+      "I made ${number} ${noun} from ${niche}. Here's exactly how.",
+      "When I ${verb} ${topic}, everyone said I was ${reaction}.",
+      "From ${beginner} to ${expert} in ${timeframe} - my ${niche} transformation.",
+      "The ${adjective} moment I realized I needed to ${verb} ${topic}."
+    ],
+    "list": [
+      "${number} ${adjective} ${niche} secrets in ${time}.",
+      "${number} ${niche} tips that ${effect} your ${metric}.",
+      "${number} things I wish I knew before ${verb}ing ${topic}.",
+      "Top ${number} ${niche} tips for beginners in 2025.",
+      "${number} ${adjective} ways to ${verb} your ${niche} ${noun}.",
+      "${number} ${niche} mistakes that are costing you ${resource}.",
+      "The ${number} ${adjective} ${niche} strategies that actually work.",
+      "${number} ${noun} every ${niche} creator needs to ${verb}.",
+      "${number} ${niche} trends to watch in 2025.",
+      "${number} ${adjective} ${niche} tools that will ${verb} your workflow."
+    ],
+    "questions": [
+      "What if I told you ${topic} could ${verb} your ${noun}?",
+      "Why do ${niche} creators keep ${verb}ing ${topic} WRONG?",
+      "What's the ${adjective} ${noun} about ${topic} that no one talks about?",
+      "Can you really ${verb} ${topic} in ${time}? Let's find out.",
+      "Why does NO ONE talk about this ${niche} ${noun}?",
+      "Want to ${verb} your ${niche}? Start with THIS.",
+      "Ever wondered why ${niche} creators ${verb} ${topic} this way?",
+      "What happens when you ${verb} ${topic} for ${timeframe}?",
+      "Ready to ${verb} your ${niche}? Here's the ${adjective} starting point.",
+      "Does ${topic} actually ${verb}? The answer might surprise you."
+    ],
+    "direct": [
+      "Stop ${verb}ing ${topic} ${adjective}. Do THIS instead.",
+      "You need to ${verb} ${topic} - here's how.",
+      "If you want to ${verb} ${topic}, start with these ${number} things.",
+      "The ${adjective} ${noun} for ${verb}ing ${topic} effectively.",
+      "Here's your ${timeframe} roadmap to ${verb} ${topic}.",
+      "The ${adjective} ${noun} for ${niche} success in 2025.",
+      "If you're ${verb}ing ${topic} ${adjective}, stop. Here's why.",
+      "Your ${niche} needs THIS ${adjective} ${noun} immediately.",
+      "Start ${verb}ing ${topic} ${adjective} with these ${number} ${noun}.",
+      "The ${adjective} ${noun} that will ${verb} your ${niche} ${noun}."
+    ]
+  },
+  "variables": {
+    "niches": ["YouTube", "Content Creator", "YouTuber", "Creator", "Streaming", "Shorts", "Vlog", "Gaming", "Tech", "Music", "Dance", "Cooking", "Fitness", "Education", "Business", "Marketing", "Lifestyle"],
+    "topics": ["YouTube", "Shorts", "Thumbnail", "Title", "Hook", "Script", "SEO", "Video", "Content", "Channel", "Growth", "Audience", "Engagement", "Analytics", "Algorithm", "Viral", "Trending", "Strategy", "Planning", "Workflow"],
+    "adjectives": ["ultimate", "secret", "hidden", "powerful", "proven", "simple", "effective", "game-changing", "mind-blowing", "insane", "crazy", "viral", "trending", "revolutionary", "breakthrough", "essential", "critical", "important", "best", "worst"],
+    "verbs": ["grow", "boost", "improve", "build", "create", "master", "hack", "optimize", "increase", "double", "scale", "transform", "upgrade", "enhance", "accelerate", "skyrocket", "explode", "maximize", "unlock"],
+    "metrics": ["views", "subscribers", "engagement", "watch time", "CTR", "likes", "comments", "shares", "clicks", "traffic", "reach", "impressions", "conversion", "earnings", "ROI"],
+    "percentages": ["100%", "500%", "1000%", "50%", "300%", "200%", "10x", "5x", "2x", "3x", "25%", "75%"],
+    "numbers": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"],
+    "times": ["30 days", "7 days", "24 hours", "1 month", "3 months", "1 week", "10 minutes", "5 minutes", "1 hour", "90 days"],
+    "timeframes": ["daily", "weekly", "monthly", "yearly", "in 30 days", "in 7 days", "overnight", "in one month", "in 90 days", "in one year"],
+    "resources": ["dollars", "hours", "minutes", "subscribers", "views", "clicks", "dollars"],
+    "obstacles": ["money", "time", "experience", "skills", "equipment", "budget"],
+    "beginners": ["beginner", "noob", "newbie", "complete beginner", "novice"],
+    "experts": ["pro", "expert", "master", "veteran", "professional"],
+    "results": ["IT WORKED", "I couldn't believe it", "the results were insane", "I was shocked", "mind blown", "best decision ever", "game changer"],
+    "reactions": ["crazy", "insane", "shocked", "amazed", "impressed", "wrong", "stupid", "genius", "brilliant"],
+    "before_states": ["struggling", "broke", "failed", "nowhere", "frustrated", "stuck", "lost", "confused", "overwhelmed", "hopeless"],
+    "after_states": ["successful", "rich", "viral", "famous", "profitable", "thriving", "abundant", "free", "happy", "living the dream"],
+    "effects": ["double", "triple", "10x", "boost", "skyrocket", "transform", "revolutionize", "change", "improve", "upgrade"],
+    "steps": ["3-step", "5-step", "7-step", "simple", "easy", "quick", "actionable", "proven", "ultimate", "complete"]
+  }
+}

@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://creatortools.ai/sitemap.xml
+
+# Block common crawl issues
+Disallow: /assets/
+Disallow: /data/
+
+# Allow specific
+Allow: /assets/css/
+Allow: /assets/js/

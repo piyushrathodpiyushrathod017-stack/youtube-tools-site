@@ -1,0 +1,69 @@
+{
+  "categories": {
+    "gaming": {
+      "keywords": {
+        "fortnite": ["#Fortnite", "#FortniteBattleRoyale", "#FortniteTips", "#FortniteCommunity", "#FortniteXbox", "#FortnitePS5", "#FortnitePC", "#FortniteMobile", "#EpicGames", "#BattleRoyale", "#Gaming", "#Streamer", "#ProGamer", "#GamerLife", "#FortniteClips"],
+        "minecraft": ["#Minecraft", "#MinecraftBuilds", "#MinecraftSurvival", "#MinecraftJava", "#MinecraftBedrock", "#MinecraftCommunity", "#MinecraftCreative", "#MinecraftTips", "#BlockGame", "#SandboxGame", "#Gaming", "#MinecraftYouTuber", "#BuildBattle", "#MinecraftSkyblock", "#MinecraftHungerGames"],
+        "valorant": ["#Valorant", "#ValorantTips", "#ValorantClips", "#ValorantRanked", "#ValorantPro", "#RiotGames", "#FPSGame", "#ShootingGame", "#TacticalFPS", "#ValorantAgents", "#ValComp", "#AimTraining", "#Gaming", "#Esports", "#ProPlayer"],
+        "gta": ["#GTA5", "#GTAOnline", "#GTAV", "#GTAVRP", "#RockstarGames", "#OpenWorld", "#Gaming", "#GTACommunity", "#GTAClips", "#GrandTheftAuto", "#OnlineGaming", "#GamingLife", "#Gameplay", "#Streamer", "#GTAUpdates"],
+        "cod": ["#CallOfDuty", "#Warzone", "#CODMobile", "#CODWarzone", "#CallOfDutyMobile", "#FPS", "#ShootingGame", "#Gaming", "#BattleRoyale", "#ProGamer", "#Tournament", "#Esports", "#GamingCommunity", "#Gamer", "#AimAssassin"],
+        "roblox": ["#Roblox", "#RobloxGame", "#RobloxBuilder", "#RobloxStudio", "#GameDev", "#KidsGaming", "#Gaming", "#RobloxAvatar", "#RobloxCommunity", "#Simulation", "#Obby", "#Tycoon", "#Roleplay", "#Gaming", "#CreatorEconomy"],
+        "genshin": ["#GenshinImpact", "#Genshin", "#GenshinCharacters", "#GenshinBuilds", "#GenshinWish", "#GenshinTips", "#OpenWorld", "#RPG", "#GachaGame", "#Gaming", "#miHoYo", "#AnimeGame", "#SpiralAbyss", "#GenshinArtifact", "#Wish"],
+        "apex": ["#ApexLegends", "#ApexLegendsMobile", "#ApexClips", "#ApexRanked", "#BattleRoyale", "#FPS", "#Gaming", "#RespawnEntertainment", "#ApexCommunity", "#BRB", "#Wraith", "#Pathfinder", "#Legendary", "#GamerLife", "#ProGaming"]
+      },
+      "general": ["#Gaming", "#Gamer", "#GamingCommunity", "#ProGamer", "#Streamer", "#Gameplay", "#GamingLife", "#Esports", "#CompetitiveGaming", "#LetsPlay", "#GamingTips", "#GameTips", "#VideoGames", "#OnlineGaming", "#GamerBoy"]
+    },
+    "tech": {
+      "keywords": {
+        "productivity": ["#Productivity", "#ProductivityTips", "#ProductivityHacks", "#WorkSmarter", "#TimeManagement", "#Efficiency", "#GoalSetting", "#TaskManagement", "#FocusMode", "#DeepWork", "#WorkLifeBalance", "#ProductivityApps", "#ToolsForWork", "#StartupLife", "#Entrepreneur"],
+        "ai": ["#ArtificialIntelligence", "#AI", "#MachineLearning", "#DeepLearning", "#AIGenerated", "#AITools", "#ChatGPT", "#OpenAI", "#TechInnovation", "#FutureOfWork", "#AIArt", "#AITutorial", "#TechTrends", "#Automation", "#AIRevolution"],
+        "software": ["#Software", "#SoftwareDevelopment", "#Coding", "#Programming", "#Developer", "#WebDevelopment", "#AppDevelopment", "#Tech", "#CodeLife", "#DevCommunity", "#SoftwareEngineer", "#TechTips", "#LearnToCode", "#ProgrammingTips", "#TechTutorials"],
+        "apps": ["#Apps", "#MobileApps", "#AppReview", "#BestApps", "#ProductivityApps", "#TechApps", "#AppDevelopment", "#iOS", "#Android", "#AppStore", "#GooglePlay", "#NewApps", "#TrendingApps", "#UsefulApps", "#AppTips"]
+      },
+      "general": ["#Technology", "#Tech", "#TechTips", "#TechCommunity", "#Innovation", "#DigitalTransformation", "#FutureTech", "#TechTrends", "#NewTechnology", "#TechReview", "#Gadgets", "#TechTutorials", "#TechnologyNews", "#Digital", "#TechLife"]
+    },
+    "education": {
+      "keywords": {
+        "study": ["#StudyTips", "#StudyMotivation", "#Studying", "#StudyWithMe", "#StudyHard", "#ExamPrep", "#StudyRoutine", "#ProductiveStudy", "#StudyGrinding", "#StudentLife", "#StudyAbroad", "#OnlineLearning", "#DistanceLearning", "#LearnFromHome", "#EducationMatters"],
+        "math": ["#Math", "#Mathematics", "#MathTips", "#MathHelp", "#MathTutor", "#Maths", "#MathProblems", "#MathGames", "#MathsTricks", "#Algebra", "#Calculus", "#Geometry", "#MathEducation", "#LearnMath", "#MathsLearning"],
+        "science": ["#Science", "#Physics", "#Chemistry", "#Biology", "#ScienceExperiments", "#ScientificMethod", "#ScienceFacts", "#STEM", "#ScienceEducation", "#PhysicsFun", "#ChemistryLab", "#BiologyLife", "#ScienceTutorials", "#ScienceProjects", "#LearnScience"],
+        "language": ["#LanguageLearning", "#LearnEnglish", "#Spanish", "#French", "#LanguageTips", "#LanguageStudy", "#Polyglot", "#LanguageExchange", "#LanguageApp", "#EnglishLearning", "#ESL", "#Fluent", "#LanguageCulture", "#LearnLanguage", "#Vocabulary"]
+      },
+      "general": ["#Education", "#Learning", "#OnlineEducation", "#E-Learning", "#Students", "#TeacherLife", "#Study", "#Knowledge", "#Skills", "#SelfImprovement", "#PersonalGrowth", "#LearnNewThings", "#Educational", "#Academic", "#EdTech"]
+    },
+    "music": {
+      "keywords": {
+        "production": ["#MusicProduction", "#BeatMaking", "#MusicProducer", "#DAW", "#FLStudio", "#Ableton", "#LogicPro", "#BeatMaker", "#MusicMaking", "#StudioLife", "#Songwriting", "#MusicCreation", "#SoundDesign", "#AudioEngineer", "#MusicTech"],
+        "singing": ["#Singing", "#VocalTraining", "#Singer", "#VocalCoach", "#SingingTips", "#VoiceTraining", "#Singers", "#Vocals", "#SingingTechnique", "#LearnToSing", "#VocalExercises", "#SingingLesson", "#VoiceLessons", "#Sing", "#Vocalist"],
+        "instrument": ["#LearnGuitar", "#Guitar", "#Piano", "#Drums", "#Bass", "#GuitarLessons", "#PianoLessons", "#LearnMusic", "#Instrument", "#MusicalInstruments", "#MusicLessons", "#GuitarTutorial", "#PianoTutorial", "#PlayMusic", "#MusicianLife"]
+      },
+      "general": ["#Music", "#MusicVideo", "#NewMusic", "#MusicLover", "#Musician", "#MusicCommunity", "#MusicIndustry", "#Song", "#MusicProduction", "#MusicEducation", "#IndieMusic", "#MusicLove", "#MusicDiscovery", "#MusicTrends", "#MusicLife"]
+    },
+    "lifestyle": {
+      "keywords": {
+        "fitness": ["#Fitness", "#Workout", "#Gym", "#FitnessMotivation", "#FitnessJourney", "#Bodybuilding", "#Exercise", "#Training", "#FitLife", "#HealthAndFitness", "#WorkoutMotivation", "#FitnessTips", "#GymLife", "#FitnessGoals", "#FitFam"],
+        "food": ["#Food", "#Cooking", "#Recipe", "#Foodie", "#Delicious", "#Yummy", "#Tasty", "#HomeCooking", "#ChefLife", "#FoodBlog", "#FoodPorn", "#CookingTips", "#RecipeIdeas", "#EatClean", "#FoodLover"],
+        "travel": ["#Travel", "#Traveling", "#TravelVlog", "#Wanderlust", "#TravelDiaries", "#Adventure", "#TravelBlog", "#Explore", "#TravelGram", "#TravelLife", "#TravelTips", "#Vacation", "#Trip", "#TravelPhotography", "#WorldTraveler"],
+        "fashion": ["#Fashion", "#Style", "#Outfit", "#FashionBlogger", "#FashionTips", "#StyleInspo", "#Clothing", "#OOTD", "#FashionStyle", "#StreetStyle", "#FashionTrends", "#Wardrobe", "#LookGood", "#Fashionista", "#StyleTips"],
+        "business": ["#Business", "#Entrepreneur", "#Startup", "#SmallBusiness", "#BusinessTips", "#Success", "#Motivation", "#Money", "#FinancialFreedom", "#SideHustle", "#PassiveIncome", "#WorkFromHome", "#OnlineBusiness", "#Entrepreneurship", "#BusinessGrowth"]
+      },
+      "general": ["#Lifestyle", "#Life", "#Motivation", "#SelfImprovement", "#PersonalDevelopment", "#Inspiration", "#Mindset", "#Goals", "#Success", "#PositiveVibes", "#LiveYourBestLife", "#GrowthMindset", "#LifeTips", "#BetterLife", "#HappyLife"]
+    },
+    "entertainment": {
+      "keywords": {
+        "vlog": ["#Vlog", "#Vlogger", "#DailyVlog", "#VlogLife", "#Vlogging", "#YouTubeVlog", "#Vlogmas", "#VlogChannel", "#Vloggers", "#VlogStyle", "#VlogContent", "#Vloggy", "#VlogLife", "#VloggersLife", "#NewVlog"],
+        "prank": ["#Pranks", "#PrankCall", "#PranksVideo", "#FunnyPranks", "#PrankChannel", "#PrankCompilation", "#EpicPranks", "#PrankWar", "#Funny", "#Comedy", "#Pranks2024", "#ViralPranks", "#Prankster", "#PranksGoneWrong", "#PrankVideos"],
+        "challenge": ["#Challenge", "#ChallengeAccepted", "#ChallengeVideo", "#24HourChallenge", "#30DayChallenge", "#ChallengeComplete", "#FunChallenge", "#CrazyChallenge", "#ViralChallenge", "#TikTokChallenge", "#ChallengeTime", "#NewChallenge", "#ChallengeSeries", "#ChallengeVlog", "#ChallengeDay"]
+      },
+      "general": ["#Entertainment", "#Funny", "#Comedy", "#Viral", "#Trending", "#ViralVideo", "#Fun", "#Laughter", "#Humor", "#ComedyVideo", "#Laugh", "#FunnyVideo", "#ContentCreator", "#YouTube", "#Video"]
+    },
+    "shorts": {
+      "keywords": {
+        "tips": ["#Shorts", "#Tips", "#QuickTips", "#LifeHacks", "#Hack", "#TipsAndTricks", "#ProTips", "#Useful", "#EasyTips", "#SimpleTips", "#HelpfulTips", "#TipsForYou", "#SmartTips", "#DIYTips", "#Trick"],
+        "facts": ["#Facts", "#DidYouKnow", "#Interesting", "#AmazingFacts", "#RandomFacts", "#MindBlown", "#FactOfTheDay", "#Knowledge", "#LearnSomethingNew", "#ShockingFacts", "#TrueFacts", "#FactCheck", "#Fact", "#InterestingFacts", "#FactsDaily"],
+        "tutorial": ["#Tutorial", "#HowTo", "#Learn", "#QuickTutorial", "#EasyTutorial", "#StepByStep", "#DIY", "#HowToDo", "#TutorialTips", "#LearnOnline", "#Education", "#Skill", "#LearnSomething", "#Teach", "#TutorialVideo"]
+      },
+      "general": ["#Shorts", "#ShortsVideo", "#YouTubeShorts", "#ViralShorts", "#TrendingShorts", "#ShortsCompilation", "#WatchThis", "#MustWatch", "#Interesting", "#Educational", "#Entertaining", "#Value", "#Useful", "#Learn", "#Content"]
+    }
+  }
+}
