@@ -18,7 +18,7 @@
   <meta property="og:description" content="Browse all 15 free YouTube creator tools for content creators.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://creatortools.ai/tools.html">
-  <meta property="og:image" content="assets/images/og-image.svg">
+  <meta property="og:image" content="https://creatortools.ai/assets/images/og-image.svg">
   
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
@@ -58,11 +58,11 @@
         </a>
         
         <!-- Desktop Menu -->
-        <div class="hide-mobile flex gap-6 items-center">
-          <a href="index.html" class="font-medium hover:text-primary transition no-underline">Home</a>
-          <a href="tools.html" class="font-semibold text-primary no-underline">Tools</a>
-          <a href="blog/10-youtube-seo-tips.html" class="font-medium hover:text-primary transition no-underline">Blog</a>
-          <a href="about.html" class="font-medium hover:text-primary transition no-underline">About</a>
+        <div class="hidden md:flex gap-6 items-center">
+          <a href="index.html" class="font-medium hover:text-primary transition">Home</a>
+          <a href="tools.html" class="font-semibold text-primary">Tools</a>
+          <a href="blog/10-youtube-seo-tips.html" class="font-medium hover:text-primary transition">Blog</a>
+          <a href="about.html" class="font-medium hover:text-primary transition">About</a>
           
           <button id="theme-toggle" class="p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition">
             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -72,7 +72,7 @@
         </div>
         
         <!-- Mobile Menu Button -->
-        <button id="mobile-menu-btn" class="hide-desktop p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800">
+        <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800">
           <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
           </svg>
@@ -80,7 +80,7 @@
       </div>
       
       <!-- Mobile Menu -->
-      <div id="mobile-menu" class="hidden hide-desktop mt-4 pb-4">
+      <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4">
         <div class="flex flex-col gap-4">
           <a href="index.html" class="font-medium hover:text-primary transition no-underline">Home</a>
           <a href="tools.html" class="font-semibold text-primary no-underline">Tools</a>
@@ -115,6 +115,7 @@
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
         </svg>
         <input type="text" id="tool-search" class="input" placeholder="Search tools by name or keyword..." autocomplete="off">
+        <div style="position:absolute;right:1rem;top:50%;transform:translateY(-50%);font-size:0.7rem;color:var(--primary);font-weight:600;pointer-events:none" id="live-indicator">LIVE</div>
       </div>
     </div>
   </section>
@@ -345,10 +346,10 @@
   </section>
 
   <!-- CTA -->
-  <section class="py-20 bg-gradient-to-r from-primary to-secondary">
+  <section class="py-12 md:py-20 bg-gradient-to-r from-primary to-secondary">
     <div class="container text-center">
-      <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Ready to Grow Your Channel?</h2>
-      <p class="text-xl text-white/80 mb-8 max-w-2xl mx-auto">Start using our free tools today and see the difference in your content quality and engagement.</p>
+      <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-4">Ready to Grow Your Channel?</h2>
+      <p class="text-lg sm:text-xl text-white/80 mb-8 max-w-2xl mx-auto">Start using our free tools today and see the difference in your content quality and engagement.</p>
       <a href="index.html" class="btn bg-white text-primary hover:bg-gray-100 btn-lg">
         Back to Home
       </a>
@@ -358,7 +359,7 @@
   <!-- Footer -->
   <footer>
     <div class="container">
-      <div class="grid grid-4 gap-8 mb-12">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-12">
         <div>
           <a href="index.html" class="flex items-center gap-2 text-2xl font-extrabold mb-4">
             <span class="text-primary">Creator</span><span class="text-white">Tools</span><span class="text-accent">AI</span>
