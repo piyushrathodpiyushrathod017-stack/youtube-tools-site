@@ -10,10 +10,6 @@
   <link rel="canonical" href="https://creatortools.ai/">
   
   <!-- Favicon -->
-  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
-  <link rel="icon" type="image/png" href="../favicon.ico">
-  
-  <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="icon" type="image/png" href="favicon.ico">
   
@@ -75,7 +71,7 @@
         </a>
         
         <!-- Desktop Menu -->
-        <div class="hide-mobile flex gap-6 items-center">
+        <div class="hidden md:flex gap-6 items-center">
           <a href="index.html" class="font-semibold text-primary">Home</a>
           <a href="tools.html" class="font-medium hover:text-primary transition">Tools</a>
           <a href="blog/10-youtube-seo-tips.html" class="font-medium hover:text-primary transition">Blog</a>
@@ -89,7 +85,7 @@
         </div>
         
         <!-- Mobile Menu Button -->
-        <button id="mobile-menu-btn" class="hide-desktop p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800">
+        <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800">
           <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
           </svg>
@@ -97,7 +93,7 @@
       </div>
       
       <!-- Mobile Menu -->
-      <div id="mobile-menu" class="hidden hide-desktop mt-4 pb-4">
+      <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4">
         <div class="flex flex-col gap-4">
           <a href="index.html" class="font-semibold text-primary">Home</a>
           <a href="tools.html" class="font-medium hover:text-primary transition">Tools</a>
@@ -119,7 +115,7 @@
           15 Free Tools • No API Required • Browser-Based
         </div>
         
-        <h1 class="text-4xl md:text-6xl font-extrabold mb-6 animate-fade-in" style="animation-delay: 0.1s;">
+        <h1 class="text-3xl sm:text-4xl md:text-6xl font-extrabold mb-6 animate-fade-in" style="animation-delay: 0.1s;">
           Supercharge Your <span class="gradient-text">YouTube Growth</span>
         </h1>
         
@@ -140,7 +136,7 @@
         </div>
         
         <!-- Stats -->
-        <div class="grid grid-cols-3 gap-8 mt-16 max-w-lg mx-auto animate-fade-in" style="animation-delay: 0.4s;">
+        <div class="grid grid-cols-3 gap-4 md:gap-8 mt-16 max-w-lg mx-auto animate-fade-in" style="animation-delay: 0.4s;">
           <div>
             <div class="text-3xl font-bold text-primary" data-count="13" data-suffix="+">13+</div>
             <div class="text-gray-500 dark:text-gray-400 text-sm">Tools</div>
@@ -168,7 +164,7 @@
         </p>
       </div>
       
-      <div class="grid grid-4 gap-6">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
         <!-- Tool 1 -->
         <a href="tools/youtube-title-generator.html" class="tool-card group">
           <div class="tool-icon">
@@ -257,7 +253,7 @@
         <p class="text-gray-600 dark:text-gray-300 text-lg">Find the perfect tool for your needs</p>
       </div>
       
-      <div class="grid grid-3 gap-6">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
         <div class="card text-center hover-lift cursor-pointer">
           <div class="w-16 h-16 mx-auto mb-4 rounded-2xl bg-green-100 dark:bg-green-900 flex items-center justify-center">
             <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -329,7 +325,7 @@
         <p class="text-gray-600 dark:text-gray-300 text-lg">Everything you need to grow your channel</p>
       </div>
       
-      <div class="grid grid-4 gap-6">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
         <!-- Tools 1-8 -->
         <a href="tools/youtube-title-generator.html" class="tool-card group">
           <div class="tool-icon">
@@ -496,7 +492,7 @@
         <p class="text-gray-600 dark:text-gray-300 text-lg">Built for creators, by creators</p>
       </div>
       
-      <div class="grid grid-3 gap-8">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
         <div class="card">
           <div class="w-14 h-14 rounded-2xl bg-green-100 dark:bg-green-900 flex items-center justify-center mb-4">
             <svg class="w-7 h-7 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -613,10 +609,10 @@
   </section>
 
   <!-- CTA -->
-  <section class="py-20 bg-gradient-to-r from-primary to-secondary">
+  <section class="py-12 md:py-20 bg-gradient-to-r from-primary to-secondary">
     <div class="container text-center">
-      <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Ready to Grow Your Channel?</h2>
-      <p class="text-xl text-white/80 mb-8 max-w-2xl mx-auto">Start using our free tools today and see the difference in your content quality and engagement.</p>
+      <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-4">Ready to Grow Your Channel?</h2>
+      <p class="text-lg sm:text-xl text-white/80 mb-8 max-w-2xl mx-auto">Start using our free tools today and see the difference in your content quality and engagement.</p>
       <a href="tools.html" class="btn bg-white text-primary hover:bg-gray-100 btn-lg">
         Start Creating Now
       </a>
@@ -626,7 +622,7 @@
   <!-- Footer -->
   <footer>
     <div class="container">
-      <div class="grid grid-4 gap-8 mb-12">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-12">
         <div>
           <a href="index.html" class="flex items-center gap-2 text-2xl font-extrabold mb-4">
             <span class="text-primary">Creator</span><span class="text-white">Tools</span><span class="text-accent">AI</span>

@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -46,7 +46,7 @@
         <a href="../index.html" class="flex items-center gap-2 text-2xl font-extrabold">
           <span class="text-primary">Creator</span><span class="text-secondary">Tools</span><span class="text-accent">AI</span>
         </a>
-        <div class="hide-mobile flex gap-6 items-center">
+        <div class="hidden md:flex flex gap-6 items-center">
           <a href="../index.html" class="font-medium hover:text-primary transition">Home</a>
           <a href="../tools.html" class="font-medium hover:text-primary transition">Tools</a>
           <a href="../blog/10-youtube-seo-tips.html" class="font-medium hover:text-primary transition">Blog</a>
@@ -55,11 +55,13 @@
             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" /></svg>
           </button>
         </div>
-        <button id="mobile-menu-btn" class="hide-desktop p-2"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg></button>
+        <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg></button>
       </div>
-      <div id="mobile-menu" class="hidden hide-desktop mt-4 pb-4 flex flex-col gap-4">
+      <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4 flex flex-col gap-4">
         <a href="../index.html" class="font-medium hover:text-primary transition">Home</a>
         <a href="../tools.html" class="font-medium hover:text-primary transition">Tools</a>
+        <a href="../blog/10-youtube-seo-tips.html" class="font-medium hover:text-primary transition">Blog</a>
+        <a href="../about.html" class="font-medium hover:text-primary transition">About</a>
       </div>
     </div>
   </nav>
@@ -133,7 +135,7 @@
 
     <footer class="bg-gray-900 text-white py-12">
     <div class="container">
-      <div class="grid grid-4 gap-8 mb-12">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-12">
         <div>
           <a href="../index.html" class="flex items-center gap-2 text-2xl font-extrabold mb-4">
             <span class="text-primary">Creator</span><span class="text-white">Tools</span><span class="text-accent">AI</span>
@@ -185,296 +187,3 @@
   <script src="../assets/js/tools.js" defer></script>
 </body>
 </html>
-
-
-
-
-
-
-
-
-
-
- class="font-medium hover:text-primary transition">Tools</a>
-          <a href="../blog/10-youtube-seo-tips.html" class="font-medium hover:text-primary transition">Blog</a>
-          <a href="../about.html" class="font-medium hover:text-primary transition">About</a>
-          <button id="theme-toggle" class="p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800">
-            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" /></svg>
-          </button>
-        </div>
-        <button id="mobile-menu-btn" class="hide-desktop p-2"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg></button>
-      </div>
-      <div id="mobile-menu" class="hidden hide-desktop mt-4 pb-4 flex flex-col gap-4">
-        <a href="../index.html" class="font-medium hover:text-primary transition">Home</a>
-        <a href="../tools.html" class="font-medium hover:text-primary transition">Tools</a>
-      </div>
-    </div>
-  </nav>
-
-  <main class="pt-24 pb-16">
-    <div id="title-generator" class="container">
-      <div class="max-w-3xl mx-auto">
-        <div class="text-center mb-8">
-          <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-green-100 dark:bg-green-900 text-green-700 text-sm font-semibold mb-4">
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" /></svg>
-            Title Generator
-          </div>
-          <h1 class="text-3xl md:text-4xl font-bold mb-4">YouTube Title Generator</h1>
-          <p class="text-gray-600 dark:text-gray-300 text-lg">Generate catchy, click-worthy titles for your YouTube videos instantly.</p>
-        </div>
-
-        <div class="tool-workspace">
-          <div class="tool-input-section">
-            <label class="block font-semibold mb-2">Select Your Niche</label>
-            <select id="niche-select" class="input select">
-              <option value="gaming">Gaming</option>
-              <option value="tech">Tech & Software</option>
-              <option value="education">Education</option>
-              <option value="entertainment">Entertainment</option>
-              <option value="music">Music</option>
-              <option value="lifestyle">Lifestyle</option>
-              <option value="food">Food & Cooking</option>
-            </select>
-          </div>
-
-          <button id="generate-titles" class="btn btn-primary w-full">
-            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg>
-            Generate Titles
-          </button>
-
-          <div class="tool-output-section mt-6" id="title-output">
-            <p class="text-gray-500 text-center">Click generate to get title ideas...</p>
-          </div>
-        </div>
-
-        <div class="mt-8">
-          <h3 class="font-bold text-lg mb-4">Related Tools</h3>
-          <div class="grid grid-2 gap-4">
-            <a href="hook-generator.html" class="card hover-lift">
-              <div class="flex items-center gap-3">
-                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-purple-500 to-pink-500 flex items-center justify-center text-white">
-                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg>
-                </div>
-                <div>
-                  <h4 class="font-semibold">Hook Generator</h4>
-                  <p class="text-sm text-gray-500">Create viral hooks</p>
-                </div>
-              </div>
-            </a>
-            <a href="hashtag-generator.html" class="card hover-lift">
-              <div class="flex items-center gap-3">
-                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-pink-500 to-rose-500 flex items-center justify-center text-white">
-                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 20l4-16m2 16l4-16M6 9h14M4 15h14" /></svg>
-                </div>
-                <div>
-                  <h4 class="font-semibold">Hashtag Generator</h4>
-                  <p class="text-sm text-gray-500">Generate hashtags</p>
-                </div>
-              </div>
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </main>
-
-    <footer class="bg-gray-900 text-white py-12">
-    <div class="container">
-      <div class="grid grid-4 gap-8 mb-12">
-        <div>
-          <a href="../index.html" class="flex items-center gap-2 text-2xl font-extrabold mb-4">
-            <span class="text-primary">Creator</span><span class="text-white">Tools</span><span class="text-accent">AI</span>
-          </a>
-          <p class="text-gray-400 text-sm">Free browser-based tools for YouTube creators. No API keys, no signup required.</p>
-        </div>
-        <div>
-          <h4 class="font-bold text-white mb-4">Tools</h4>
-          <div class="flex flex-col gap-2">
-            <a href="../tools/youtube-title-generator.html" class="footer-link">Title Generator</a>
-            <a href="../tools/hashtag-generator.html" class="footer-link">Hashtag Generator</a>
-            <a href="../tools/hook-generator.html" class="footer-link">Hook Generator</a>
-            <a href="../tools/seo-score-checker.html" class="footer-link">SEO Checker</a>
-            <a href="../tools/thumbnail-previewer.html" class="footer-link">Thumbnail Tools</a>
-            <a href="../tools/youtube-url-documentary-planner.html" class="footer-link">Documentary Planner</a>
-            <a href="../tools/youtube-copyright-risk-checker.html" class="footer-link">Copyright Checker</a>
-            <a href="../tools/youtube-video-download-guide.html" class="footer-link">Download Guide</a>
-          </div>
-        </div>
-        <div>
-          <h4 class="font-bold text-white mb-4">Company</h4>
-          <div class="flex flex-col gap-2">
-            <a href="../about.html" class="footer-link">About Us</a>
-            <a href="../contact.html" class="footer-link">Contact</a>
-            <a href="../blog/10-youtube-seo-tips.html" class="footer-link">Blog</a>
-          </div>
-        </div>
-        <div>
-          <h4 class="font-bold text-white mb-4">Legal</h4>
-          <div class="flex flex-col gap-2">
-            <a href="../privacy-policy.html" class="footer-link">Privacy Policy</a>
-            <a href="../terms.html" class="footer-link">Terms of Service</a>
-          </div>
-        </div>
-      </div>
-      <div class="border-t border-gray-700 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
-        <p class="text-gray-400 text-sm">© 2026 CreatorTools AI. All rights reserved.</p>
-        <div class="flex gap-4">
-          <a href="#" class="social-icon"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/></svg></a>
-          <a href="#" class="social-icon"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
-          <a href="#" class="social-icon"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"/></svg></a>
-        </div>
-      </div>
-    </div>
-  </footer>
-
-  <script src="../assets/js/app.js" defer></script>
-  <script src="../assets/js/animations.js" defer></script>
-  <script src="../assets/js/tools.js" defer></script>
-</body>
-</html>
-
-
-
-
-
-
-
-
-
-
- class="font-medium hover:text-primary transition">Tools</a>
-      </div>
-    </div>
-  </nav>
-
-  <main class="pt-24 pb-16">
-    <div id="title-generator" class="container">
-      <div class="max-w-3xl mx-auto">
-        <div class="text-center mb-8">
-          <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-green-100 dark:bg-green-900 text-green-700 text-sm font-semibold mb-4">
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" /></svg>
-            Title Generator
-          </div>
-          <h1 class="text-3xl md:text-4xl font-bold mb-4">YouTube Title Generator</h1>
-          <p class="text-gray-600 dark:text-gray-300 text-lg">Generate catchy, click-worthy titles for your YouTube videos instantly.</p>
-        </div>
-
-        <div class="tool-workspace">
-          <div class="tool-input-section">
-            <label class="block font-semibold mb-2">Select Your Niche</label>
-            <select id="niche-select" class="input select">
-              <option value="gaming">Gaming</option>
-              <option value="tech">Tech & Software</option>
-              <option value="education">Education</option>
-              <option value="entertainment">Entertainment</option>
-              <option value="music">Music</option>
-              <option value="lifestyle">Lifestyle</option>
-              <option value="food">Food & Cooking</option>
-            </select>
-          </div>
-
-          <button id="generate-titles" class="btn btn-primary w-full">
-            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg>
-            Generate Titles
-          </button>
-
-          <div class="tool-output-section mt-6" id="title-output">
-            <p class="text-gray-500 text-center">Click generate to get title ideas...</p>
-          </div>
-        </div>
-
-        <div class="mt-8">
-          <h3 class="font-bold text-lg mb-4">Related Tools</h3>
-          <div class="grid grid-2 gap-4">
-            <a href="hook-generator.html" class="card hover-lift">
-              <div class="flex items-center gap-3">
-                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-purple-500 to-pink-500 flex items-center justify-center text-white">
-                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg>
-                </div>
-                <div>
-                  <h4 class="font-semibold">Hook Generator</h4>
-                  <p class="text-sm text-gray-500">Create viral hooks</p>
-                </div>
-              </div>
-            </a>
-            <a href="hashtag-generator.html" class="card hover-lift">
-              <div class="flex items-center gap-3">
-                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-pink-500 to-rose-500 flex items-center justify-center text-white">
-                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 20l4-16m2 16l4-16M6 9h14M4 15h14" /></svg>
-                </div>
-                <div>
-                  <h4 class="font-semibold">Hashtag Generator</h4>
-                  <p class="text-sm text-gray-500">Generate hashtags</p>
-                </div>
-              </div>
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </main>
-
-    <footer class="bg-gray-900 text-white py-12">
-    <div class="container">
-      <div class="grid grid-4 gap-8 mb-12">
-        <div>
-          <a href="../index.html" class="flex items-center gap-2 text-2xl font-extrabold mb-4">
-            <span class="text-primary">Creator</span><span class="text-white">Tools</span><span class="text-accent">AI</span>
-          </a>
-          <p class="text-gray-400 text-sm">Free browser-based tools for YouTube creators. No API keys, no signup required.</p>
-        </div>
-        <div>
-          <h4 class="font-bold text-white mb-4">Tools</h4>
-          <div class="flex flex-col gap-2">
-            <a href="../tools/youtube-title-generator.html" class="footer-link">Title Generator</a>
-            <a href="../tools/hashtag-generator.html" class="footer-link">Hashtag Generator</a>
-            <a href="../tools/hook-generator.html" class="footer-link">Hook Generator</a>
-            <a href="../tools/seo-score-checker.html" class="footer-link">SEO Checker</a>
-            <a href="../tools/thumbnail-previewer.html" class="footer-link">Thumbnail Tools</a>
-            <a href="../tools/youtube-url-documentary-planner.html" class="footer-link">Documentary Planner</a>
-            <a href="../tools/youtube-copyright-risk-checker.html" class="footer-link">Copyright Checker</a>
-            <a href="../tools/youtube-video-download-guide.html" class="footer-link">Download Guide</a>
-          </div>
-        </div>
-        <div>
-          <h4 class="font-bold text-white mb-4">Company</h4>
-          <div class="flex flex-col gap-2">
-            <a href="../about.html" class="footer-link">About Us</a>
-            <a href="../contact.html" class="footer-link">Contact</a>
-            <a href="../blog/10-youtube-seo-tips.html" class="footer-link">Blog</a>
-          </div>
-        </div>
-        <div>
-          <h4 class="font-bold text-white mb-4">Legal</h4>
-          <div class="flex flex-col gap-2">
-            <a href="../privacy-policy.html" class="footer-link">Privacy Policy</a>
-            <a href="../terms.html" class="footer-link">Terms of Service</a>
-          </div>
-        </div>
-      </div>
-      <div class="border-t border-gray-700 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
-        <p class="text-gray-400 text-sm">© 2026 CreatorTools AI. All rights reserved.</p>
-        <div class="flex gap-4">
-          <a href="#" class="social-icon"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/></svg></a>
-          <a href="#" class="social-icon"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
-          <a href="#" class="social-icon"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"/></svg></a>
-        </div>
-      </div>
-    </div>
-  </footer>
-
-  <script src="../assets/js/app.js" defer></script>
-  <script src="../assets/js/animations.js" defer></script>
-  <script src="../assets/js/tools.js" defer></script>
-</body>
-</html>
-
-
-
-
-
-
-
-
-
-

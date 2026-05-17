@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -8,8 +8,6 @@
   <meta name="keywords" content="copyright checker, YouTube copyright, Content ID, copyright risk, fair use">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://creatortools.ai/tools/youtube-copyright-risk-checker.html">
-  
-  <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="../favicon.svg">
   <link rel="icon" type="image/png" href="../favicon.ico">
   <meta property="og:title" content="YouTube Copyright Risk Checker - CreatorTools AI">
@@ -41,18 +39,17 @@
     <div class="container">
       <div class="flex-between">
         <a href="../index.html" class="flex items-center gap-2 text-2xl font-extrabold"><span class="text-primary">Creator</span><span class="text-secondary">Tools</span><span class="text-accent">AI</span></a>
-        <div class="hide-mobile flex gap-6 items-center">
+        <div class="hidden md:flex flex gap-6 items-center">
           <a href="../index.html" class="font-medium hover:text-primary">Home</a>
           <a href="../tools.html" class="font-medium hover:text-primary">Tools</a>
           <button id="theme-toggle" class="p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition">
             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
           </button>
         </div>
-        <button id="mobile-menu-btn" class="hide-desktop p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition">
-          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
         </button>
       </div>
-      <div id="mobile-menu" class="hidden hide-desktop mt-4 pb-4">
+      <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4">
         <div class="flex flex-col gap-4">
           <a href="../index.html" class="font-semibold text-primary">Home</a>
           <a href="../tools.html" class="font-medium hover:text-primary transition">Tools</a>
@@ -72,100 +69,39 @@
             Copyright Risk Checker
           </div>
           <h1 class="text-3xl md:text-4xl font-bold mb-4">YouTube Copyright Risk Checker</h1>
-          <p class="text-gray-600 dark:text-gray-300 text-lg">Get an educational risk assessment for your video based on the information you provide.</p>
+          <p class="text-gray-600 dark:text-gray-300 text-lg">Paste any YouTube video URL to get an instant copyright risk assessment.</p>
         </div>
 
         <div class="bg-amber-50 dark:bg-amber-900/30 border border-amber-200 dark:border-amber-700 rounded-xl p-4 mb-8 text-sm text-amber-800 dark:text-amber-200">
-          <strong>Important Disclaimer:</strong> This tool does not access YouTube Content ID and cannot guarantee copyright safety. It only gives a basic educational risk analysis based on user-provided information. Always consult a legal professional for copyright concerns.
+          <strong>Important Disclaimer:</strong> This tool does not access YouTube Content ID and cannot guarantee copyright safety. It provides an educational risk estimate based on public video metadata. Always consult a legal professional for copyright concerns.
         </div>
 
         <div class="tool-workspace">
           <div class="tool-input-section">
             <label class="block font-semibold mb-2">YouTube Video URL</label>
-            <input type="text" id="copyright-url" class="input" placeholder="https://www.youtube.com/watch?v=...">
-          </div>
-          <div class="tool-input-section">
-            <label class="block font-semibold mb-2">Video Title / Topic</label>
-            <input type="text" id="copyright-topic" class="input" placeholder="e.g., Top 10 Gaming Moments">
-          </div>
-          <div class="tool-input-section">
-            <label class="block font-semibold mb-2">Description (optional)</label>
-            <textarea id="copyright-description" class="input" rows="3" placeholder="Brief video description..."></textarea>
-          </div>
-          <div class="grid grid-2 gap-4">
-            <div class="tool-input-section">
-              <label class="block font-semibold mb-2">Music Used?</label>
-              <select id="copyright-music" class="input select">
-                <option value="none">No music</option>
-                <option value="royalty-free">Royalty-free with license</option>
-                <option value="youtube-library">YouTube Audio Library</option>
-                <option value="original">Original music</option>
-                <option value="licensed">Licensed music</option>
-                <option value="copyrighted">Copyrighted / unknown source</option>
-              </select>
-            </div>
-            <div class="tool-input-section">
-              <label class="block font-semibold mb-2">Clips / Footage Used?</label>
-              <select id="copyright-clips" class="input select">
-                <option value="none">No third-party clips</option>
-                <option value="own">My own footage</option>
-                <option value="stock">Stock footage with license</option>
-                <option value="short">Short third-party clips (<10s)</option>
-                <option value="long">Long third-party clips</option>
-                <option value="movie">Movie / TV clips</option>
-                <option value="sports">Sports clips</option>
-                <option value="news">News clips</option>
-              </select>
-            </div>
-          </div>
-          <div class="grid grid-2 gap-4">
-            <div class="tool-input-section">
-              <label class="block font-semibold mb-2">Images Used?</label>
-              <select id="copyright-images" class="input select">
-                <option value="own">My own images</option>
-                <option value="royalty-free">Royalty-free images</option>
-                <option value="third-party">Third-party images</option>
-              </select>
-            </div>
-            <div class="tool-input-section">
-              <label class="block font-semibold mb-2">Voiceover Type</label>
-              <select id="copyright-voiceover" class="input select">
-                <option value="original">Original voiceover</option>
-                <option value="ai">AI voiceover</option>
-                <option value="none">No voiceover</option>
-              </select>
-            </div>
-          </div>
-          <div class="space-y-3 mb-6">
-            <label class="flex items-center gap-3 p-3 rounded-lg border border-gray-200 dark:border-gray-700">
-              <input type="checkbox" id="copyright-original" class="w-5 h-5 text-primary">
-              <span class="text-sm">Content is 100% original (my own creation)</span>
-            </label>
-            <label class="flex items-center gap-3 p-3 rounded-lg border border-gray-200 dark:border-gray-700">
-              <input type="checkbox" id="copyright-licensed-music" class="w-5 h-5 text-primary">
-              <span class="text-sm">I have a license for all music used</span>
-            </label>
-            <label class="flex items-center gap-3 p-3 rounded-lg border border-gray-200 dark:border-gray-700">
-              <input type="checkbox" id="copyright-movie-clips" class="w-5 h-5 text-primary">
-              <span class="text-sm">Contains movie / TV / sports / news clips</span>
-            </label>
-            <label class="flex items-center gap-3 p-3 rounded-lg border border-gray-200 dark:border-gray-700">
-              <input type="checkbox" id="copyright-reused" class="w-5 h-5 text-primary">
-              <span class="text-sm">This is reused / repurposed content</span>
-            </label>
+            <input type="url" id="copyright-url" class="input" placeholder="https://www.youtube.com/watch?v=...">
           </div>
           <button id="check-copyright" class="btn btn-primary w-full text-lg py-3">
             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
             Check Copyright Risk
           </button>
+          <div id="url-error" class="mt-3 text-red-600 dark:text-red-400 text-sm font-medium hidden"></div>
+        </div>
+
+        <!-- Loading -->
+        <div id="loading-spinner" class="hidden mt-8 text-center">
+          <div class="inline-block w-8 h-8 border-4 border-primary border-t-transparent rounded-full animate-spin"></div>
+          <p class="mt-3 text-gray-500">Analyzing video metadata...</p>
         </div>
 
         <!-- Results -->
         <div id="copyright-results" class="mt-8 hidden">
-          <div id="video-preview" class="card mb-6 p-0 overflow-hidden hidden">
+          <div id="video-preview" class="card mb-6 p-0 overflow-hidden">
             <img id="copyright-thumbnail" class="w-full aspect-video object-cover" alt="Video thumbnail">
-            <div class="p-4">
-              <p id="copyright-video-id" class="text-sm text-gray-500"></p>
+            <div class="p-4 space-y-1">
+              <p id="copyright-video-title" class="font-semibold text-sm line-clamp-2"></p>
+              <p id="copyright-channel-name" class="text-sm text-gray-500"></p>
+              <p id="copyright-video-id" class="text-xs text-gray-400"></p>
             </div>
           </div>
 
@@ -209,7 +145,7 @@
           <h2 class="text-2xl font-bold mb-6">Frequently Asked Questions</h2>
           <div class="accordion-item">
             <button class="accordion-header"><span>Can this tool check YouTube Content ID?</span><svg class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg></button>
-            <div class="accordion-content"><div class="accordion-body"><p>No. This tool does not access YouTube Content ID and cannot perform a real copyright scan. It only provides an educational risk assessment based on the information you enter manually. YouTube Content ID is a proprietary system only available to copyright holders through YouTube's official tools.</p></div></div>
+            <div class="accordion-content"><div class="accordion-body"><p>No. This tool does not access YouTube Content ID and cannot perform a real copyright scan. It provides an educational risk estimate based on public video metadata (title, channel name). YouTube Content ID is a proprietary system only available to copyright holders through YouTube's official tools.</p></div></div>
           </div>
           <div class="accordion-item">
             <button class="accordion-header"><span>Is this a real copyright scanner?</span><svg class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg></button>
@@ -238,7 +174,7 @@
 
   <footer class="bg-gray-900 text-white py-12">
     <div class="container">
-      <div class="grid grid-4 gap-8 mb-12">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-12">
         <div>
           <a href="../index.html" class="flex items-center gap-2 text-2xl font-extrabold mb-4"><span class="text-primary">Creator</span><span class="text-white">Tools</span><span class="text-accent">AI</span></a>
           <p class="text-gray-400 text-sm">Free browser-based tools for YouTube creators. No API keys, no signup required.</p>
@@ -303,52 +239,346 @@
       return null;
     }
 
-    function getRiskLevel(answers) {
-      let score = 0;
+    async function fetchVideoMetadata(videoUrl, videoId) {
+      const oembedUrl = 'https://www.youtube.com/oembed?url=' + encodeURIComponent(videoUrl) + '&format=json';
+      const response = await fetch(oembedUrl);
+      if (!response.ok) throw new Error('Failed to fetch video metadata');
+      const data = await response.json();
+      return {
+        title: data.title || 'Unknown Title',
+        channel: data.author_name || 'Unknown Channel',
+        channelUrl: data.author_url || '',
+        thumbnail: 'https://img.youtube.com/vi/' + videoId + '/maxresdefault.jpg',
+        videoId: videoId
+      };
+    }
+
+    const copyrightedKeywords = [
+      'movie', 'trailer', 'music video', 'lyrics', 'full album',
+      'full song', 'official video', 'official audio', 'mv', 'ost',
+      'soundtrack', 'theme song', 'opening', 'ending', 'full episode',
+      'full movie', 'clip', 'scene',
+      'nba', 'nfl', 'uefa', 'premier league', 'champions league',
+      'world cup', 'olympics', 'fifa', 'cricket', 'super bowl',
+      'marvel', 'dc comics', 'disney', 'netflix', 'hbo', 'star wars',
+      'harry potter', 'lord of the rings', 'game of thrones',
+      'stranger things', 'squid game', 'breaking bad', 'friends',
+      'the office', 'rick and morty',
+      'anime', 'naruto', 'one piece', 'dragon ball', 'attack on titan',
+      'demon slayer', 'jujutsu kaisen', 'chainsaw man', 'spy x family',
+      'my hero academia', 'death note', 'pokemon',
+      'avatar', 'last airbender',
+      'live performance', 'concert', 'streaming',
+      'forza', 'horizon', 'call of duty', 'gta', 'grand theft auto',
+      'minecraft', 'fortnite', 'valorant', 'pubg', 'apex legends',
+      'league of legends', 'overwatch', 'rocket league',
+      'counter strike', 'dota', 'world of warcraft', 'fall guys',
+      'among us', 'elden ring', 'god of war', 'spider-man',
+      'red dead', 'cyberpunk', 'assassin\'s creed', 'far cry',
+      'battlefield', 'halo', 'gears of war', 'mario', 'zelda',
+      'pokemon', 'final fantasy', 'metal gear', 'silent hill',
+      'resident evil', 'street fighter', 'mortal kombat',
+      'tom clancy', 'rainbow six', 'f1 2', 'nba 2k', 'madden'
+    ];
+
+    const brandKeywords = [
+      'lamborghini', 'ferrari', 'porsche', 'bugatti', 'tesla',
+      'mercedes', 'bmw', 'audi', 'nissan', 'toyota', 'honda',
+      'ford', 'chevrolet', 'dodge', 'mclaren', 'koenigsegg',
+      'pagani', 'aston martin', 'bentley', 'rolls royce',
+      'jaguar', 'land rover', 'volkswagen', 'hyundai', 'kia',
+      'nike', 'adidas', 'gucci', 'louis vuitton', 'chanel',
+      'supreme', 'balenciaga', 'versace', 'prada', 'armani',
+      'rolex', 'omega', 'iphone', 'samsung', 'windows', 'microsoft',
+      'apple', 'google', 'playstation', 'xbox', 'nintendo',
+      'nintendo switch', 'ps5', 'ps4', 'xbox series', 'steam'
+    ];
+
+    const highRiskIndicatorPatterns = [
+      'copyright', 'claim', 'content id', 'strike', 'fair use',
+      'no copyright', 'copyright free', 'royalty free', 'free music',
+      'nocopyright', 'copyrightfree', 'free bgm', 'no copyright'
+    ];
+
+    function analyzeChannel(channel) {
+      const c = channel.toLowerCase();
+      const results = { score: 0, reasons: [], type: 'unknown' };
+
+      const officialIndicators = [
+        { pattern: 'vevo', label: 'official music video distributor' },
+        { pattern: 'publishing', label: 'music publisher' },
+        { pattern: 'records', label: 'record label' },
+        { pattern: 'pictures', label: 'film studio or distributor' },
+        { pattern: 'studios', label: 'production studio' },
+        { pattern: 'network', label: 'media network' },
+        { pattern: 'entertainment', label: 'media/entertainment company' },
+        { pattern: 'corporation', label: 'registered corporation' },
+        { pattern: 'inc$', label: 'registered company (Inc.)' },
+        { pattern: 'ltd$', label: 'registered company (Ltd.)' },
+        { pattern: 'limited$', label: 'registered company' },
+        { pattern: 'league', label: 'professional sports league' },
+        { pattern: 'sports$', label: 'sports organization' },
+        { pattern: 'channel$', label: 'official content channel' },
+        { pattern: 'tv$', label: 'television network or channel' },
+        { pattern: 'news$', label: 'news organization' },
+        { pattern: 'media$', label: 'media outlet' },
+        { pattern: 'movies$', label: 'film distributor' },
+        { pattern: 'music$', label: 'music distributor' },
+        { pattern: 'games$', label: 'game publisher' }
+      ];
+
+      let isOfficial = false;
+      let officialLabel = 'official content publisher';
+      for (const item of officialIndicators) {
+        try {
+          const re = new RegExp(item.pattern, 'i');
+          if (re.test(c)) {
+            isOfficial = true;
+            officialLabel = item.label;
+            break;
+          }
+        } catch (e) {
+          if (c.includes(item.pattern)) {
+            isOfficial = true;
+            officialLabel = item.label;
+            break;
+          }
+        }
+      }
+
+      const brandNames = [
+        'disney', 'marvel', 'dc', 'warner bros', 'universal',
+        'paramount', 'sony', 'netflix', 'hbo', 'hulu', 'amazon',
+        'apple', 'microsoft', 'google', 'nintendo', 'playstation',
+        'xbox', 'sega', 'square enix', 'ubisoft', 'ea', 'activision',
+        'blizzard', 'rockstar', 'bethesda', 'capcom', 'bandai',
+        'konami', 'sega', '2k', 'epic games', 'riot games',
+        'mojang', 'valve', 'battle', 'dice', 'wb', 'mtv', 'cnn',
+        'bbc', 'fox', 'abc', 'nbc', 'cbs', 'espn', 'nfl', 'nba',
+        'mlb', 'nhl', 'fifa', 'uefa', 'wwe', 'aew', 'ufc',
+        'pixar', 'dreamworks', 'illumination', 'studio ghibli'
+      ];
+      const matchedBrand = brandNames.find(b => c.includes(b));
+
+      if (isOfficial && matchedBrand) {
+        results.score -= 25;
+        results.reasons.push({ text: 'Channel is an official ' + officialLabel + ' (' + matchedBrand + ') — likely holds copyright to this content', deduct: true });
+        results.type = 'official_brand';
+      } else if (isOfficial) {
+        results.score -= 15;
+        results.reasons.push({ text: 'Channel appears to be an ' + officialLabel + ', reducing claim risk', deduct: true });
+        results.type = 'official';
+      } else if (matchedBrand) {
+        results.score -= 8;
+        results.reasons.push({ text: 'Channel name references brand "' + matchedBrand + '" — may be official or fan channel', deduct: true });
+        results.type = 'brand_reference';
+      }
+
+      const highRiskChannelPatterns = [
+        { pattern: 'clips', score: 12, msg: 'Clip channel — likely reuses copyrighted footage from other sources' },
+        { pattern: 'edits', score: 10, msg: 'Edit channel — likely uses others\' content without permission' },
+        { pattern: 'fan.?page', score: 10, msg: 'Fan channel — not the original copyright holder, likely reuses content' },
+        { pattern: 'fan.?made', score: 8, msg: 'Fan-made content channel — may use copyrighted material' },
+        { pattern: 'fan.?account', score: 10, msg: 'Fan account — reuploads or edits others\' content' },
+        { pattern: 'fan', score: 6, msg: 'Fan channel — typically not the original copyright holder' },
+        { pattern: 'compilation', score: 10, msg: 'Compilation channel — uses clips from multiple sources' },
+        { pattern: 'best.?of', score: 8, msg: '"Best of" channel — reuses highlights from other creators' },
+        { pattern: 'moments', score: 6, msg: 'Moments/highlights channel — reuses game or show footage' },
+        { pattern: 'highlights', score: 6, msg: 'Highlights channel — reuses clips from events, games, or shows' },
+        { pattern: 'movie.?clip', score: 14, msg: 'Movie clip channel — direct reuse of copyrighted film content' },
+        { pattern: 'trailers?', score: 8, msg: 'Trailer channel — may reupload promotional content without license' },
+        { pattern: 'scenes?', score: 10, msg: 'Scene channel — reuses segments from movies or TV' },
+        { pattern: 'episodes?', score: 12, msg: 'Episode channel — likely reuploads full episodes without permission' },
+        { pattern: 'series', score: 10, msg: 'Series channel — reuses full series or show content' },
+        { pattern: 'gaming', score: 8, msg: 'Gaming channel — uses game footage which may contain copyrighted music and assets' },
+        { pattern: 'gamer', score: 6, msg: 'Gamer channel — gameplay footage may trigger Content ID on game music' },
+        { pattern: 'gameplay', score: 8, msg: 'Gameplay channel — uses copyrighted game visuals and audio' },
+        { pattern: 'plays', score: 4, msg: 'Gaming/plays channel — game content may have copyright claims' },
+        { pattern: 'yt ?gamer', score: 8, msg: 'YouTube gamer channel — game footage is frequently Content ID claimed' },
+        { pattern: 'react', score: 6, msg: 'Reaction channel — may use substantial portions of others\' work' },
+        { pattern: 'lyrics', score: 14, msg: 'Lyrics channel — reuses copyrighted song lyrics and audio' },
+        { pattern: 'songs? ', score: 10, msg: 'Music/song channel — may use copyrighted recordings without license' },
+        { pattern: 'beats', score: 10, msg: 'Beat/music channel — may sample or use unlicensed audio' },
+        { pattern: 'remix', score: 12, msg: 'Remix channel — uses copyrighted music as base material' },
+        { pattern: 'mashup', score: 12, msg: 'Mashup channel — combines multiple copyrighted works' },
+        { pattern: 'cover ', score: 8, msg: 'Cover channel — performs copyrighted songs without mechanical license' },
+        { pattern: 'tribute ', score: 6, msg: 'Tribute channel — may use copyrighted content in tributes' },
+        { pattern: 'world', score: 3, msg: 'General content channel — varied copyright risk' },
+        { pattern: 'viral', score: 5, msg: 'Viral content channel — likely curates and reuses trending content' },
+        { pattern: 'daily.?upload', score: 8, msg: 'Daily upload channel — high volume suggests curated/reused content' },
+        { pattern: 'stream', score: 4, msg: 'Streaming channel — stream VODs may contain copyrighted music' },
+        { pattern: 'movies?\\.', score: 12, msg: 'Movie channel — likely distributes copyrighted films' }
+      ];
+
+      for (const item of highRiskChannelPatterns) {
+        try {
+          const re = new RegExp(item.pattern, 'i');
+          if (re.test(c)) {
+            results.score += item.score;
+            results.reasons.push({ text: item.msg, deduct: false });
+            break;
+          }
+        } catch (e) {
+          if (c.includes(item.pattern.replace(/[.?$\\]/g, ''))) {
+            results.score += item.score;
+            results.reasons.push({ text: item.msg, deduct: false });
+            break;
+          }
+        }
+      }
+
+      const lowRiskChannelPatterns = [
+        { pattern: 'vlog', label: 'Vlog channel — typically original, personal content' },
+        { pattern: 'tutorial', label: 'Tutorial channel — educational, fair use friendly' },
+        { pattern: 'how ?to', label: 'How-to channel — instructional, original content' },
+        { pattern: 'education', label: 'Educational channel — fair use protections often apply' },
+        { pattern: 'learn', label: 'Learning channel — original educational content' },
+        { pattern: 'review', label: 'Review channel — commentary/criticism, fair use eligible' },
+        { pattern: 'unboxing', label: 'Unboxing channel — original footage' },
+        { pattern: 'cooking', label: 'Cooking channel — typically original content' },
+        { pattern: 'recipe', label: 'Recipe channel — original food content' },
+        { pattern: 'food', label: 'Food channel — typically original footage' },
+        { pattern: 'travel', label: 'Travel channel — original vlog-style footage' },
+        { pattern: 'photography', label: 'Photography channel — original creative work' },
+        { pattern: 'art', label: 'Art channel — original creative content' },
+        { pattern: 'craft', label: 'Crafts channel — original handmade content' },
+        { pattern: 'diy', label: 'DIY channel — original instructional content' },
+        { pattern: 'fitness', label: 'Fitness channel — original workout footage' },
+        { pattern: 'workout', label: 'Workout channel — original content' },
+        { pattern: 'yoga', label: 'Yoga channel — original instructional content' },
+        { pattern: 'meditation', label: 'Meditation channel — original audio content' },
+        { pattern: 'science', label: 'Science channel — educational/original content' },
+        { pattern: 'tech', label: 'Tech channel — original reviews and commentary' },
+        { pattern: 'documentary', label: 'Documentary channel — educational content' },
+        { pattern: 'podcast', label: 'Podcast channel — original recorded content' }
+      ];
+
+      for (const item of lowRiskChannelPatterns) {
+        try {
+          const re = new RegExp(item.pattern, 'i');
+          if (re.test(c)) {
+            results.score -= 8;
+            results.reasons.push({ text: item.label + ', reducing risk', deduct: true });
+            break;
+          }
+        } catch (e) {
+          if (c.includes(item.pattern.replace(/[.?$\\]/g, ''))) {
+            results.score -= 8;
+            results.reasons.push({ text: item.label + ', reducing risk', deduct: true });
+            break;
+          }
+        }
+      }
+
+      if (c.length <= 15 && !c.includes(' ') && !c.match(/[^a-z0-9]/) && !isOfficial && !matchedBrand) {
+        const exempt = ['pewdiepie', 'mrbeast', 'ksi', 'tommyinnit', 'jacksepticeye', 'markiplier', 'dantdm', 'sssniperwolf', 'sidemen', 'zerkaa', 'vikkstar123', 'miniminter', 'w2s', 'tbjzl', 'behzinga', 'josh', 'tobi'];
+        if (!exempt.includes(c)) {
+          results.score += 4;
+          if (!results.reasons.some(r => r.text.includes('Personal'))) {
+            results.reasons.push({ text: 'Personal/small creator channel — less likely to have proper content licenses', deduct: false });
+          }
+        }
+      }
+
+      if (results.reasons.length === 0) {
+        results.score += 2;
+      }
+
+      return results;
+    }
+
+    function analyzeTitle(title, channel) {
+      const titleLower = title.toLowerCase();
       const reasons = [];
+      let score = 0;
 
-      if (answers.movieClips || answers.clips === 'movie' || answers.clips === 'sports' || answers.clips === 'news') {
-        score += 40;
-        reasons.push('Contains movie/TV/sports/news clips which carry high copyright risk');
+      const channelAnalysis = analyzeChannel(channel);
+      score += channelAnalysis.score;
+      reasons.push(...channelAnalysis.reasons);
+
+      const titleWords = titleLower.split(/\s+/).filter(w => w.length > 2);
+
+      const matchedKeywords = copyrightedKeywords.filter(k => titleLower.includes(k));
+      if (matchedKeywords.length > 0) {
+        const addScore = Math.min(matchedKeywords.length * 10, 40);
+        score += addScore;
+        reasons.push({ text: 'Title references game/film/TV franchise ("' + matchedKeywords.slice(0, 3).join('", "') + '") — copyrighted content likely', deduct: false });
       }
-      if (answers.reused) {
-        score += 20;
-        reasons.push('Reused/repurposed content may trigger Content ID');
+
+      const matchedBrands = brandKeywords.filter(k => titleLower.includes(k));
+      if (matchedBrands.length > 0) {
+        const addScore = Math.min(matchedBrands.length * 8, 25);
+        score += addScore;
+        reasons.push({ text: 'Title mentions trademarked brand ("' + matchedBrands.slice(0, 2).join('", "') + '") — may trigger brand claims', deduct: false });
       }
-      if (answers.music === 'copyrighted' || answers.music === 'none' && answers.licensedMusic === false) {
-        score += 25;
-        reasons.push('Music source is unclear or potentially copyrighted');
-      }
-      if (answers.clips === 'long') {
-        score += 20;
-        reasons.push('Long third-party clips significantly increase risk');
-      }
-      if (answers.clips === 'short') {
+
+      const hasHighRiskPhrase = highRiskIndicatorPatterns.some(p => titleLower.includes(p));
+      if (hasHighRiskPhrase) {
         score += 10;
-        reasons.push('Short third-party clips - lower but still some risk');
-      }
-      if (answers.images === 'third-party') {
-        score += 5;
-        reasons.push('Third-party images used without clear license');
-      }
-      if (answers.voiceover === 'none') {
-        score += 5;
-        reasons.push('No voiceover - content may appear less transformative');
+        reasons.push({ text: 'Title references copyright/fair use terms, suggesting reused content', deduct: false });
       }
 
-      if (answers.original) { score = Math.max(0, score - 30); }
-      if (answers.licensedMusic && (answers.music === 'licensed' || answers.music === 'royalty-free')) { score = Math.max(0, score - 15); }
-      if (answers.clips === 'own' || answers.clips === 'none') { score = Math.max(0, score - 20); }
+      const originalIndicators = ['original', 'my own', 'created', 'original content', 'oc', '自制'];
+      const hasOriginal = originalIndicators.some(w => titleLower.includes(w));
+      if (hasOriginal) {
+        score -= 10;
+        reasons.push({ text: 'Title suggests original content, reducing risk', deduct: true });
+      }
 
+      const gamingKeywords = ['gameplay', 'walkthrough', 'lets play', 'let\'s play', 'no commentary', 'playthrough'];
+      const hasGamingKeywords = gamingKeywords.some(g => titleLower.includes(g));
+      if (hasGamingKeywords || (channelAnalysis.type !== 'official_brand' && matchedKeywords.length > 0)) {
+        score += 6;
+        if (!reasons.some(r => r.text.includes('game'))) {
+          reasons.push({ text: 'Gaming content uses copyrighted game assets (music, maps, characters)', deduct: false });
+        }
+      }
+
+      const musicIndicators = ['cover', 'remix', 'mashup', 'medley', 'tribute', 'remake', 'instrumental', 'song', 'beats', 'prod by', 'type beat', 'lofi', 'lo-fi'];
+      const hasMusic = musicIndicators.some(m => titleLower.includes(m));
+      if (hasMusic) {
+        score += 18;
+        reasons.push({ text: 'Music content (cover/remix/song) has high copyright risk from both original composition and recording', deduct: false });
+      }
+
+      if (titleLower.includes('tutorial') || titleLower.includes('how to') || titleLower.includes('guide') || titleLower.includes('review') || titleLower.includes('reaction') || titleLower.includes('analysis')) {
+        score -= 8;
+        reasons.push({ text: 'Educational/commentary/review content — fair use may apply, reducing risk', deduct: true });
+      }
+
+      if (titleLower.includes('vlog') || titleLower.includes('daily vlog') || titleLower.includes('day in the life') || titleLower.includes('daily life')) {
+        score -= 10;
+        reasons.push({ text: 'Vlog/daily life content is typically original footage, reducing risk', deduct: true });
+      }
+
+      if (titleWords.length < 3) {
+        score += 5;
+        reasons.push({ text: 'Short/vague title may indicate reused or low-effort content', deduct: false });
+      }
+
+      if (titleLower.includes('free') || titleLower.includes('download') || titleLower.includes('watch full')) {
+        score += 8;
+        reasons.push({ text: 'Title promotes free access to content — potential redistribution risk', deduct: false });
+      }
+
+      if (titleLower.includes('reaction') || titleLower.includes('react')) {
+        score += 5;
+        reasons.push({ text: 'Reaction content may use substantial portions of original work', deduct: false });
+      }
+
+      score = Math.max(0, Math.min(100, score));
+      return { score, reasons };
+    }
+
+    function getRiskLevel(score) {
       let level, color;
       if (score >= 50) { level = 'High'; color = 'bg-red-100 text-red-700 dark:bg-red-900 dark:text-red-300'; }
       else if (score >= 20) { level = 'Medium'; color = 'bg-yellow-100 text-yellow-700 dark:bg-yellow-900 dark:text-yellow-300'; }
       else { level = 'Low'; color = 'bg-green-100 text-green-700 dark:bg-green-900 dark:text-green-300'; }
-
-      return { level, color, score: Math.min(100, score), reasons };
+      return { level, color, score: Math.min(100, score) };
     }
 
-    function getSuggestions(level, answers) {
+    function getSuggestions(level) {
       const suggestions = [];
       if (level === 'High') {
         suggestions.push('Replace any movie, TV, sports, or news clips with original footage');
@@ -361,17 +591,16 @@
         suggestions.push('Document all licenses for music, footage, and images used');
         suggestions.push('Consider using entirely original assets for future videos');
       } else {
-        suggestions.push('Continue creating original content - you\'re on the right track');
+        suggestions.push('Continue creating original content — you\'re on the right track');
         suggestions.push('Keep records of all licenses and permissions for your assets');
         suggestions.push('Add clear disclaimers and credits where appropriate');
       }
-      if (answers.voiceover === 'none') suggestions.push('Adding an original voiceover helps establish transformative use');
-      if (!answers.licensedMusic) suggestions.push('Always use licensed or royalty-free music to be safe');
+      suggestions.push('Adding an original voiceover helps establish transformative use');
+      suggestions.push('Always use licensed or royalty-free music to be safe');
       return suggestions;
     }
 
     function getChecklist(level) {
-      const items = [];
       const all = [
         'All footage is original or properly licensed',
         'All music is royalty-free or properly licensed',
@@ -386,31 +615,33 @@
         'Video complies with YouTube Community Guidelines',
         'Monetization eligibility requirements are met'
       ];
-      if (level === 'High') { items.push(...all); }
-      else if (level === 'Medium') { items.push(...all.slice(0, 8)); }
-      else { items.push(...all.slice(0, 5)); }
-      return items;
+      if (level === 'High') return [...all];
+      else if (level === 'Medium') return [...all.slice(0, 8)];
+      else return [...all.slice(0, 5)];
     }
 
-    function buildReport(answers, risk) {
+    function buildReport(videoMeta, score, reasons) {
       const lines = [
         'CREATORTOOLS AI - COPYRIGHT RISK REPORT',
         '========================================',
         'Disclaimer: This is an educational analysis only.',
         'It does not replace YouTube Content ID or legal advice.',
         '',
-        'Risk Level: ' + risk.level + ' (' + risk.score + '/100)',
+        'Video Title: ' + videoMeta.title,
+        'Channel: ' + videoMeta.channel,
+        'Video URL: ' + videoMeta.url,
+        '',
+        'Risk Level: ' + score.level + ' (' + score.score + '/100)',
         '',
         'Risk Factors:',
-        ...risk.reasons.map(r => '  - ' + r),
+        ...reasons.map(r => '  ' + (r.deduct ? '[-] ' : '[+] ') + r.text),
         '',
         'Safe Fix Suggestions:',
-        ...getSuggestions(risk.level, answers).map(s => '  - ' + s),
+        ...getSuggestions(score.level).map(s => '  - ' + s),
         '',
         'Upload Checklist:',
-        ...getChecklist(risk.level).map(c => '  [ ] ' + c),
+        ...getChecklist(score.level).map(c => '  [ ] ' + c),
         '',
-        'Video URL: ' + (answers.url || 'N/A'),
         'Generated: ' + new Date().toISOString().split('T')[0]
       ];
       return lines.join('\n');
@@ -418,987 +649,116 @@
 
     document.addEventListener('DOMContentLoaded', function() {
       const checkBtn = document.getElementById('check-copyright');
+      const urlInput = document.getElementById('copyright-url');
+      const errorEl = document.getElementById('url-error');
+      const spinner = document.getElementById('loading-spinner');
+      const results = document.getElementById('copyright-results');
       if (!checkBtn) return;
 
-      checkBtn.addEventListener('click', function() {
-        const url = document.getElementById('copyright-url').value.trim();
-        const topic = document.getElementById('copyright-topic').value.trim();
-        const desc = document.getElementById('copyright-description').value.trim();
-        const music = document.getElementById('copyright-music').value;
-        const clips = document.getElementById('copyright-clips').value;
-        const images = document.getElementById('copyright-images').value;
-        const voiceover = document.getElementById('copyright-voiceover').value;
-        const original = document.getElementById('copyright-original').checked;
-        const licensedMusic = document.getElementById('copyright-licensed-music').checked;
-        const movieClips = document.getElementById('copyright-movie-clips').checked;
-        const reused = document.getElementById('copyright-reused').checked;
+      checkBtn.addEventListener('click', async function() {
+        const url = urlInput.value.trim();
+        errorEl.classList.add('hidden');
+        results.classList.add('hidden');
 
-        const videoId = extractVideoId(url);
-        const preview = document.getElementById('video-preview');
-        if (videoId) {
-          document.getElementById('copyright-thumbnail').src = 'https://img.youtube.com/vi/' + videoId + '/maxresdefault.jpg';
-          document.getElementById('copyright-video-id').textContent = 'Video ID: ' + videoId;
-          preview.classList.remove('hidden');
-        } else if (url) {
-          document.getElementById('copyright-video-id').textContent = 'Could not extract video ID';
-          preview.classList.remove('hidden');
-        } else {
-          preview.classList.add('hidden');
+        if (!url) {
+          errorEl.textContent = 'Please enter a YouTube video URL';
+          errorEl.classList.remove('hidden');
+          urlInput.focus();
+          return;
         }
 
-        const answers = { url, topic, desc, music, clips, images, voiceover, original, licensedMusic, movieClips, reused };
-        const risk = getRiskLevel(answers);
+        const videoId = extractVideoId(url);
+        if (!videoId) {
+          errorEl.textContent = 'Invalid YouTube URL. Please use a valid YouTube video link.';
+          errorEl.classList.remove('hidden');
+          return;
+        }
 
-        document.getElementById('copyright-results').classList.remove('hidden');
-        document.getElementById('copyright-results').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        spinner.classList.remove('hidden');
+        checkBtn.disabled = true;
+        checkBtn.innerHTML = '<div class="inline-block w-5 h-5 border-2 border-white border-t-transparent rounded-full animate-spin mr-2"></div> Analyzing...';
 
-        const badge = document.getElementById('risk-badge');
-        badge.className = 'inline-flex items-center gap-2 px-6 py-3 rounded-full text-lg font-bold ' + risk.color;
-        badge.innerHTML = '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-2.5L13.732 4c-.77-.833-1.964-.833-2.732 0L4.082 16.5c-.77.833.192 2.5 1.732 2.5z"/></svg> ' + risk.level + ' Risk (' + risk.score + '/100)';
-        document.getElementById('risk-summary').textContent = risk.level === 'Low' ? 'Your content appears low-risk. Keep up the good practices!' : risk.level === 'Medium' ? 'Some risk factors detected. Review suggestions below.' : 'High copyright risk detected. Review and make changes before uploading.';
+        try {
+          const meta = await fetchVideoMetadata(url, videoId);
+          meta.url = url;
 
-        const breakdown = document.getElementById('risk-breakdown');
-        breakdown.innerHTML = risk.reasons.length ? risk.reasons.map(r => '<div class="flex items-start gap-3 p-3 rounded-lg bg-red-50 dark:bg-red-900/20"><svg class="w-5 h-5 text-red-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg><span class="text-sm text-red-700 dark:text-red-300">' + r + '</span></div>').join('') : '<div class="flex items-start gap-3 p-3 rounded-lg bg-green-50 dark:bg-green-900/20"><svg class="w-5 h-5 text-green-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg><span class="text-sm text-green-700 dark:text-green-300">No major risk factors detected based on provided information.</span></div>';
+          spinner.classList.add('hidden');
+          checkBtn.disabled = false;
+          checkBtn.innerHTML = '<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>\n            Check Copyright Risk';
 
-        const fixes = document.getElementById('fix-suggestions');
-        fixes.innerHTML = getSuggestions(risk.level, answers).map(s => '<div class="flex items-start gap-3 p-3 rounded-lg bg-blue-50 dark:bg-blue-900/20"><svg class="w-5 h-5 text-blue-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg><span class="text-sm text-blue-700 dark:text-blue-300">' + s + '</span></div>').join('');
+          document.getElementById('copyright-thumbnail').src = meta.thumbnail;
+          document.getElementById('copyright-thumbnail').onerror = function() {
+            this.src = 'https://img.youtube.com/vi/' + videoId + '/hqdefault.jpg';
+          };
+          document.getElementById('copyright-video-title').textContent = meta.title;
+          document.getElementById('copyright-channel-name').textContent = meta.channel;
+          document.getElementById('copyright-video-id').textContent = 'Video ID: ' + videoId;
 
-        const checklist = document.getElementById('upload-checklist');
-        checklist.innerHTML = getChecklist(risk.level).map(c => '<label class="flex items-center gap-3 p-3 rounded-lg border border-gray-200 dark:border-gray-700 cursor-pointer"><input type="checkbox" class="w-5 h-5 text-primary"><span class="text-sm">' + c + '</span></label>').join('');
+          const analysis = analyzeTitle(meta.title, meta.channel);
+          const riskScore = getRiskLevel(analysis.score);
+          const analysisReasons = analysis.reasons;
 
-        document.getElementById('copy-report').onclick = function() {
-          const report = buildReport(answers, risk);
-          if (window.appUtils && window.appUtils.copyToClipboard) {
-            window.appUtils.copyToClipboard(report);
-            window.appUtils.showToast('Report copied to clipboard!');
-          } else {
-            navigator.clipboard.writeText(report).then(function() {
-              alert('Report copied to clipboard!');
-            });
-          }
-        };
+          results.classList.remove('hidden');
+          results.scrollIntoView({ behavior: 'smooth', block: 'start' });
 
-        document.getElementById('download-report').onclick = function() {
-          const report = buildReport(answers, risk);
-          const blob = new Blob([report], { type: 'text/plain' });
-          const a = document.createElement('a');
-          a.href = URL.createObjectURL(blob);
-          a.download = 'copyright-risk-report.txt';
-          a.click();
-          URL.revokeObjectURL(a.href);
-        };
+          const badge = document.getElementById('risk-badge');
+          badge.className = 'inline-flex items-center gap-2 px-6 py-3 rounded-full text-lg font-bold ' + riskScore.color;
+          badge.innerHTML = '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-2.5L13.732 4c-.77-.833-1.964-.833-2.732 0L4.082 16.5c-.77.833.192 2.5 1.732 2.5z"/></svg> ' + riskScore.level + ' Risk (' + riskScore.score + '/100)';
+          document.getElementById('risk-summary').textContent = riskScore.level === 'Low' ? 'Your video appears low-risk based on title and channel analysis.' : riskScore.level === 'Medium' ? 'Some risk indicators detected. Review suggestions below.' : 'High copyright risk indicators detected. Review carefully before uploading.';
+
+          const breakdown = document.getElementById('risk-breakdown');
+          breakdown.innerHTML = analysisReasons.length ? analysisReasons.map(r => {
+            const isDeduct = r.deduct;
+            const bg = isDeduct ? 'bg-green-50 dark:bg-green-900/20' : 'bg-red-50 dark:bg-red-900/20';
+            const color = isDeduct ? 'text-green-500' : 'text-red-500';
+            const icon = isDeduct ? 'M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z' : 'M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z';
+            const textColor = isDeduct ? 'text-green-700 dark:text-green-300' : 'text-red-700 dark:text-red-300';
+            const label = isDeduct ? '<span class="text-xs font-semibold text-green-600 mr-2">REDUCES RISK</span>' : '<span class="text-xs font-semibold text-red-600 mr-2">RISK FACTOR</span>';
+            return '<div class="flex items-start gap-3 p-3 rounded-lg ' + bg + '"><svg class="w-5 h-5 ' + color + ' mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="' + icon + '"/></svg><span class="text-sm ' + textColor + '">' + label + r.text + '</span></div>';
+          }).join('') : '<div class="flex items-start gap-3 p-3 rounded-lg bg-blue-50 dark:bg-blue-900/20"><svg class="w-5 h-5 text-blue-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg><span class="text-sm text-blue-700 dark:text-blue-300">Analysis based only on public video metadata. No specific risk indicators found.</span></div>';
+
+          const fixes = document.getElementById('fix-suggestions');
+          fixes.innerHTML = getSuggestions(riskScore.level).map(s => '<div class="flex items-start gap-3 p-3 rounded-lg bg-blue-50 dark:bg-blue-900/20"><svg class="w-5 h-5 text-blue-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg><span class="text-sm text-blue-700 dark:text-blue-300">' + s + '</span></div>').join('');
+
+          const checklist = document.getElementById('upload-checklist');
+          checklist.innerHTML = getChecklist(riskScore.level).map(c => '<label class="flex items-center gap-3 p-3 rounded-lg border border-gray-200 dark:border-gray-700 cursor-pointer"><input type="checkbox" class="w-5 h-5 text-primary"><span class="text-sm">' + c + '</span></label>').join('');
+
+          document.getElementById('copy-report').onclick = function() {
+            const report = buildReport(meta, riskScore, analysisReasons);
+            if (window.appUtils && window.appUtils.copyToClipboard) {
+              window.appUtils.copyToClipboard(report);
+              window.appUtils.showToast('Report copied to clipboard!');
+            } else {
+              navigator.clipboard.writeText(report).then(function() {
+                alert('Report copied to clipboard!');
+              });
+            }
+          };
+
+          document.getElementById('download-report').onclick = function() {
+            const report = buildReport(meta, riskScore, analysisReasons);
+            const blob = new Blob([report], { type: 'text/plain' });
+            const a = document.createElement('a');
+            a.href = URL.createObjectURL(blob);
+            a.download = 'copyright-risk-report.txt';
+            a.click();
+            URL.revokeObjectURL(a.href);
+          };
+
+        } catch (err) {
+          spinner.classList.add('hidden');
+          checkBtn.disabled = false;
+          checkBtn.innerHTML = '<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>\n            Check Copyright Risk';
+          errorEl.textContent = 'Could not fetch video metadata. The video may be private, deleted, or the URL is invalid.';
+          errorEl.classList.remove('hidden');
+        }
+      });
+
+      urlInput.addEventListener('keydown', function(e) {
+        if (e.key === 'Enter') checkBtn.click();
       });
     });
   })();
   </script>
 </body>
 </html>
-
-
-
-
-
-
-
- class="font-medium hover:text-primary">Tools</a>
-          <button id="theme-toggle" class="p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition">
-            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
-          </button>
-        </div>
-        <button id="mobile-menu-btn" class="hide-desktop p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition">
-          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
-        </button>
-      </div>
-      <div id="mobile-menu" class="hidden hide-desktop mt-4 pb-4">
-        <div class="flex flex-col gap-4">
-          <a href="../index.html" class="font-semibold text-primary">Home</a>
-          <a href="../tools.html" class="font-medium hover:text-primary transition">Tools</a>
-          <a href="../blog/10-youtube-seo-tips.html" class="font-medium hover:text-primary transition">Blog</a>
-          <a href="../about.html" class="font-medium hover:text-primary transition">About</a>
-        </div>
-      </div>
-    </div>
-  </nav>
-
-  <main class="pt-24 pb-16">
-    <div class="container">
-      <div class="max-w-3xl mx-auto">
-        <div class="text-center mb-8">
-          <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-red-100 dark:bg-red-900 text-red-700 dark:text-red-300 text-sm font-semibold mb-4">
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-2.5L13.732 4c-.77-.833-1.964-.833-2.732 0L4.082 16.5c-.77.833.192 2.5 1.732 2.5z"/></svg>
-            Copyright Risk Checker
-          </div>
-          <h1 class="text-3xl md:text-4xl font-bold mb-4">YouTube Copyright Risk Checker</h1>
-          <p class="text-gray-600 dark:text-gray-300 text-lg">Get an educational risk assessment for your video based on the information you provide.</p>
-        </div>
-
-        <div class="bg-amber-50 dark:bg-amber-900/30 border border-amber-200 dark:border-amber-700 rounded-xl p-4 mb-8 text-sm text-amber-800 dark:text-amber-200">
-          <strong>Important Disclaimer:</strong> This tool does not access YouTube Content ID and cannot guarantee copyright safety. It only gives a basic educational risk analysis based on user-provided information. Always consult a legal professional for copyright concerns.
-        </div>
-
-        <div class="tool-workspace">
-          <div class="tool-input-section">
-            <label class="block font-semibold mb-2">YouTube Video URL</label>
-            <input type="text" id="copyright-url" class="input" placeholder="https://www.youtube.com/watch?v=...">
-          </div>
-          <div class="tool-input-section">
-            <label class="block font-semibold mb-2">Video Title / Topic</label>
-            <input type="text" id="copyright-topic" class="input" placeholder="e.g., Top 10 Gaming Moments">
-          </div>
-          <div class="tool-input-section">
-            <label class="block font-semibold mb-2">Description (optional)</label>
-            <textarea id="copyright-description" class="input" rows="3" placeholder="Brief video description..."></textarea>
-          </div>
-          <div class="grid grid-2 gap-4">
-            <div class="tool-input-section">
-              <label class="block font-semibold mb-2">Music Used?</label>
-              <select id="copyright-music" class="input select">
-                <option value="none">No music</option>
-                <option value="royalty-free">Royalty-free with license</option>
-                <option value="youtube-library">YouTube Audio Library</option>
-                <option value="original">Original music</option>
-                <option value="licensed">Licensed music</option>
-                <option value="copyrighted">Copyrighted / unknown source</option>
-              </select>
-            </div>
-            <div class="tool-input-section">
-              <label class="block font-semibold mb-2">Clips / Footage Used?</label>
-              <select id="copyright-clips" class="input select">
-                <option value="none">No third-party clips</option>
-                <option value="own">My own footage</option>
-                <option value="stock">Stock footage with license</option>
-                <option value="short">Short third-party clips (<10s)</option>
-                <option value="long">Long third-party clips</option>
-                <option value="movie">Movie / TV clips</option>
-                <option value="sports">Sports clips</option>
-                <option value="news">News clips</option>
-              </select>
-            </div>
-          </div>
-          <div class="grid grid-2 gap-4">
-            <div class="tool-input-section">
-              <label class="block font-semibold mb-2">Images Used?</label>
-              <select id="copyright-images" class="input select">
-                <option value="own">My own images</option>
-                <option value="royalty-free">Royalty-free images</option>
-                <option value="third-party">Third-party images</option>
-              </select>
-            </div>
-            <div class="tool-input-section">
-              <label class="block font-semibold mb-2">Voiceover Type</label>
-              <select id="copyright-voiceover" class="input select">
-                <option value="original">Original voiceover</option>
-                <option value="ai">AI voiceover</option>
-                <option value="none">No voiceover</option>
-              </select>
-            </div>
-          </div>
-          <div class="space-y-3 mb-6">
-            <label class="flex items-center gap-3 p-3 rounded-lg border border-gray-200 dark:border-gray-700">
-              <input type="checkbox" id="copyright-original" class="w-5 h-5 text-primary">
-              <span class="text-sm">Content is 100% original (my own creation)</span>
-            </label>
-            <label class="flex items-center gap-3 p-3 rounded-lg border border-gray-200 dark:border-gray-700">
-              <input type="checkbox" id="copyright-licensed-music" class="w-5 h-5 text-primary">
-              <span class="text-sm">I have a license for all music used</span>
-            </label>
-            <label class="flex items-center gap-3 p-3 rounded-lg border border-gray-200 dark:border-gray-700">
-              <input type="checkbox" id="copyright-movie-clips" class="w-5 h-5 text-primary">
-              <span class="text-sm">Contains movie / TV / sports / news clips</span>
-            </label>
-            <label class="flex items-center gap-3 p-3 rounded-lg border border-gray-200 dark:border-gray-700">
-              <input type="checkbox" id="copyright-reused" class="w-5 h-5 text-primary">
-              <span class="text-sm">This is reused / repurposed content</span>
-            </label>
-          </div>
-          <button id="check-copyright" class="btn btn-primary w-full text-lg py-3">
-            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-            Check Copyright Risk
-          </button>
-        </div>
-
-        <!-- Results -->
-        <div id="copyright-results" class="mt-8 hidden">
-          <div id="video-preview" class="card mb-6 p-0 overflow-hidden hidden">
-            <img id="copyright-thumbnail" class="w-full aspect-video object-cover" alt="Video thumbnail">
-            <div class="p-4">
-              <p id="copyright-video-id" class="text-sm text-gray-500"></p>
-            </div>
-          </div>
-
-          <div class="card mb-6">
-            <h2 class="text-2xl font-bold mb-4">Copyright Risk Score</h2>
-            <div id="risk-score-display" class="text-center py-6">
-              <div id="risk-badge" class="inline-flex items-center gap-2 px-6 py-3 rounded-full text-lg font-bold"></div>
-              <p id="risk-summary" class="mt-4 text-gray-600 dark:text-gray-300"></p>
-            </div>
-          </div>
-
-          <div class="card mb-6">
-            <h2 class="text-2xl font-bold mb-4">Risk Breakdown</h2>
-            <div id="risk-breakdown" class="space-y-3"></div>
-          </div>
-
-          <div class="card mb-6">
-            <h2 class="text-2xl font-bold mb-4">Safe Fix Suggestions</h2>
-            <div id="fix-suggestions" class="space-y-3"></div>
-          </div>
-
-          <div class="card mb-6">
-            <h2 class="text-2xl font-bold mb-4">YouTube Upload Checklist</h2>
-            <div id="upload-checklist" class="space-y-3"></div>
-          </div>
-
-          <div class="flex gap-4">
-            <button id="copy-report" class="btn btn-secondary flex-1">
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
-              Copy Report
-            </button>
-            <button id="download-report" class="btn btn-outline flex-1">
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-              Download Report
-            </button>
-          </div>
-        </div>
-
-        <!-- FAQ -->
-        <section class="mt-16">
-          <h2 class="text-2xl font-bold mb-6">Frequently Asked Questions</h2>
-          <div class="accordion-item">
-            <button class="accordion-header"><span>Can this tool check YouTube Content ID?</span><svg class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg></button>
-            <div class="accordion-content"><div class="accordion-body"><p>No. This tool does not access YouTube Content ID and cannot perform a real copyright scan. It only provides an educational risk assessment based on the information you enter manually. YouTube Content ID is a proprietary system only available to copyright holders through YouTube's official tools.</p></div></div>
-          </div>
-          <div class="accordion-item">
-            <button class="accordion-header"><span>Is this a real copyright scanner?</span><svg class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg></button>
-            <div class="accordion-content"><div class="accordion-body"><p>No. This is an educational tool to help creators understand common copyright risk factors. It does not scan YouTube, check databases, or provide legally binding advice. Always consult a qualified attorney for copyright questions.</p></div></div>
-          </div>
-          <div class="accordion-item">
-            <button class="accordion-header"><span>Can this guarantee monetization?</span><svg class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg></button>
-            <div class="accordion-content"><div class="accordion-body"><p>No. Copyright claims and monetization decisions are made by YouTube and copyright holders. This tool cannot predict or guarantee monetization status. Use it as a learning resource, not a guarantee.</p></div></div>
-          </div>
-          <div class="accordion-item">
-            <button class="accordion-header"><span>How can I reduce copyright risk?</span><svg class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg></button>
-            <div class="accordion-content"><div class="accordion-body"><ul class="list-disc pl-5 space-y-1"><li>Use entirely original content (footage, music, voiceover)</li><li>Get proper licenses for all third-party assets</li><li>Use the YouTube Audio Library for free music</li><li>Keep third-party clips short and transformative</li><li>Add significant creative value through editing, commentary, or education</li><li>When in doubt, don't use it — create your own</li></ul></div></div>
-          </div>
-        </section>
-
-        <div class="mt-8">
-          <h3 class="font-bold text-lg mb-4">Related Tools</h3>
-          <div class="grid grid-2 gap-4">
-            <a href="seo-score-checker.html" class="card hover-lift"><div class="flex items-center gap-3"><div class="w-10 h-10 rounded-xl bg-cyan-500 text-white flex items-center justify-center"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg></div><div><h4 class="font-semibold">SEO Score Checker</h4><p class="text-sm text-gray-500">Check your video SEO</p></div></div></a>
-            <a href="video-idea-generator.html" class="card hover-lift"><div class="flex items-center gap-3"><div class="w-10 h-10 rounded-xl bg-blue-500 text-white flex items-center justify-center"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg></div><div><h4 class="font-semibold">Video Idea Generator</h4><p class="text-sm text-gray-500">Get video ideas</p></div></div></a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </main>
-
-  <footer class="bg-gray-900 text-white py-12">
-    <div class="container">
-      <div class="grid grid-4 gap-8 mb-12">
-        <div>
-          <a href="../index.html" class="flex items-center gap-2 text-2xl font-extrabold mb-4"><span class="text-primary">Creator</span><span class="text-white">Tools</span><span class="text-accent">AI</span></a>
-          <p class="text-gray-400 text-sm">Free browser-based tools for YouTube creators. No API keys, no signup required.</p>
-        </div>
-        <div>
-          <h4 class="font-bold text-white mb-4">Tools</h4>
-          <div class="flex flex-col gap-2">
-            <a href="../tools/youtube-title-generator.html" class="footer-link">Title Generator</a>
-            <a href="../tools/hashtag-generator.html" class="footer-link">Hashtag Generator</a>
-            <a href="../tools/hook-generator.html" class="footer-link">Hook Generator</a>
-            <a href="../tools/seo-score-checker.html" class="footer-link">SEO Checker</a>
-            <a href="../tools/thumbnail-previewer.html" class="footer-link">Thumbnail Tools</a>
-            <a href="../tools/youtube-copyright-risk-checker.html" class="footer-link">Copyright Checker</a>
-            <a href="../tools/youtube-video-download-guide.html" class="footer-link">Download Guide</a>
-            <a href="../tools/youtube-url-documentary-planner.html" class="footer-link">Documentary Planner</a>
-            <a href="../tools/youtube-copyright-risk-checker.html" class="footer-link">Copyright Checker</a>
-            <a href="../tools/youtube-video-download-guide.html" class="footer-link">Download Guide</a>
-          </div>
-        </div>
-        <div>
-          <h4 class="font-bold text-white mb-4">Company</h4>
-          <div class="flex flex-col gap-2">
-            <a href="../about.html" class="footer-link">About Us</a>
-            <a href="../contact.html" class="footer-link">Contact</a>
-            <a href="../blog/10-youtube-seo-tips.html" class="footer-link">Blog</a>
-          </div>
-        </div>
-        <div>
-          <h4 class="font-bold text-white mb-4">Legal</h4>
-          <div class="flex flex-col gap-2">
-            <a href="../privacy-policy.html" class="footer-link">Privacy Policy</a>
-            <a href="../terms.html" class="footer-link">Terms of Service</a>
-          </div>
-        </div>
-      </div>
-      <div class="border-t border-gray-700 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
-        <p class="text-gray-400 text-sm">© 2026 CreatorTools AI. All rights reserved.</p>
-        <div class="flex gap-4">
-          <a href="#" class="social-icon"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/></svg></a>
-          <a href="#" class="social-icon"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
-          <a href="#" class="social-icon"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"/></svg></a>
-        </div>
-      </div>
-    </div>
-  </footer>
-
-  <script src="../assets/js/app.js" defer></script>
-  <script src="../assets/js/animations.js" defer></script>
-  <script>
-  (function() {
-    'use strict';
-
-    function extractVideoId(url) {
-      const patterns = [
-        /(?:youtube\.com\/watch\?v=|youtu\.be\/|youtube\.com\/embed\/)([^&\s?]+)/,
-        /youtube\.com\/shorts\/([^&\s?]+)/
-      ];
-      for (const p of patterns) {
-        const m = url.match(p);
-        if (m) return m[1];
-      }
-      return null;
-    }
-
-    function getRiskLevel(answers) {
-      let score = 0;
-      const reasons = [];
-
-      if (answers.movieClips || answers.clips === 'movie' || answers.clips === 'sports' || answers.clips === 'news') {
-        score += 40;
-        reasons.push('Contains movie/TV/sports/news clips which carry high copyright risk');
-      }
-      if (answers.reused) {
-        score += 20;
-        reasons.push('Reused/repurposed content may trigger Content ID');
-      }
-      if (answers.music === 'copyrighted' || answers.music === 'none' && answers.licensedMusic === false) {
-        score += 25;
-        reasons.push('Music source is unclear or potentially copyrighted');
-      }
-      if (answers.clips === 'long') {
-        score += 20;
-        reasons.push('Long third-party clips significantly increase risk');
-      }
-      if (answers.clips === 'short') {
-        score += 10;
-        reasons.push('Short third-party clips - lower but still some risk');
-      }
-      if (answers.images === 'third-party') {
-        score += 5;
-        reasons.push('Third-party images used without clear license');
-      }
-      if (answers.voiceover === 'none') {
-        score += 5;
-        reasons.push('No voiceover - content may appear less transformative');
-      }
-
-      if (answers.original) { score = Math.max(0, score - 30); }
-      if (answers.licensedMusic && (answers.music === 'licensed' || answers.music === 'royalty-free')) { score = Math.max(0, score - 15); }
-      if (answers.clips === 'own' || answers.clips === 'none') { score = Math.max(0, score - 20); }
-
-      let level, color;
-      if (score >= 50) { level = 'High'; color = 'bg-red-100 text-red-700 dark:bg-red-900 dark:text-red-300'; }
-      else if (score >= 20) { level = 'Medium'; color = 'bg-yellow-100 text-yellow-700 dark:bg-yellow-900 dark:text-yellow-300'; }
-      else { level = 'Low'; color = 'bg-green-100 text-green-700 dark:bg-green-900 dark:text-green-300'; }
-
-      return { level, color, score: Math.min(100, score), reasons };
-    }
-
-    function getSuggestions(level, answers) {
-      const suggestions = [];
-      if (level === 'High') {
-        suggestions.push('Replace any movie, TV, sports, or news clips with original footage');
-        suggestions.push('Use only royalty-free or properly licensed music from YouTube Audio Library');
-        suggestions.push('Create 100% original content to avoid Content ID matches');
-        suggestions.push('Avoid reusing other creators\' content without permission');
-      } else if (level === 'Medium') {
-        suggestions.push('Add original voiceover and commentary to make content transformative');
-        suggestions.push('Keep any third-party clips under 10 seconds and add value through editing');
-        suggestions.push('Document all licenses for music, footage, and images used');
-        suggestions.push('Consider using entirely original assets for future videos');
-      } else {
-        suggestions.push('Continue creating original content - you\'re on the right track');
-        suggestions.push('Keep records of all licenses and permissions for your assets');
-        suggestions.push('Add clear disclaimers and credits where appropriate');
-      }
-      if (answers.voiceover === 'none') suggestions.push('Adding an original voiceover helps establish transformative use');
-      if (!answers.licensedMusic) suggestions.push('Always use licensed or royalty-free music to be safe');
-      return suggestions;
-    }
-
-    function getChecklist(level) {
-      const items = [];
-      const all = [
-        'All footage is original or properly licensed',
-        'All music is royalty-free or properly licensed',
-        'All images are original or properly licensed',
-        'Voiceover is original commentary',
-        'Third-party clips are short and transformative',
-        'Content adds significant creative value',
-        'Licenses are documented and saved',
-        'No movie, TV, sports, or news clips without permission',
-        'Content is not reused from other channels without significant changes',
-        'Proper attribution given where required',
-        'Video complies with YouTube Community Guidelines',
-        'Monetization eligibility requirements are met'
-      ];
-      if (level === 'High') { items.push(...all); }
-      else if (level === 'Medium') { items.push(...all.slice(0, 8)); }
-      else { items.push(...all.slice(0, 5)); }
-      return items;
-    }
-
-    function buildReport(answers, risk) {
-      const lines = [
-        'CREATORTOOLS AI - COPYRIGHT RISK REPORT',
-        '========================================',
-        'Disclaimer: This is an educational analysis only.',
-        'It does not replace YouTube Content ID or legal advice.',
-        '',
-        'Risk Level: ' + risk.level + ' (' + risk.score + '/100)',
-        '',
-        'Risk Factors:',
-        ...risk.reasons.map(r => '  - ' + r),
-        '',
-        'Safe Fix Suggestions:',
-        ...getSuggestions(risk.level, answers).map(s => '  - ' + s),
-        '',
-        'Upload Checklist:',
-        ...getChecklist(risk.level).map(c => '  [ ] ' + c),
-        '',
-        'Video URL: ' + (answers.url || 'N/A'),
-        'Generated: ' + new Date().toISOString().split('T')[0]
-      ];
-      return lines.join('\n');
-    }
-
-    document.addEventListener('DOMContentLoaded', function() {
-      const checkBtn = document.getElementById('check-copyright');
-      if (!checkBtn) return;
-
-      checkBtn.addEventListener('click', function() {
-        const url = document.getElementById('copyright-url').value.trim();
-        const topic = document.getElementById('copyright-topic').value.trim();
-        const desc = document.getElementById('copyright-description').value.trim();
-        const music = document.getElementById('copyright-music').value;
-        const clips = document.getElementById('copyright-clips').value;
-        const images = document.getElementById('copyright-images').value;
-        const voiceover = document.getElementById('copyright-voiceover').value;
-        const original = document.getElementById('copyright-original').checked;
-        const licensedMusic = document.getElementById('copyright-licensed-music').checked;
-        const movieClips = document.getElementById('copyright-movie-clips').checked;
-        const reused = document.getElementById('copyright-reused').checked;
-
-        const videoId = extractVideoId(url);
-        const preview = document.getElementById('video-preview');
-        if (videoId) {
-          document.getElementById('copyright-thumbnail').src = 'https://img.youtube.com/vi/' + videoId + '/maxresdefault.jpg';
-          document.getElementById('copyright-video-id').textContent = 'Video ID: ' + videoId;
-          preview.classList.remove('hidden');
-        } else if (url) {
-          document.getElementById('copyright-video-id').textContent = 'Could not extract video ID';
-          preview.classList.remove('hidden');
-        } else {
-          preview.classList.add('hidden');
-        }
-
-        const answers = { url, topic, desc, music, clips, images, voiceover, original, licensedMusic, movieClips, reused };
-        const risk = getRiskLevel(answers);
-
-        document.getElementById('copyright-results').classList.remove('hidden');
-        document.getElementById('copyright-results').scrollIntoView({ behavior: 'smooth', block: 'start' });
-
-        const badge = document.getElementById('risk-badge');
-        badge.className = 'inline-flex items-center gap-2 px-6 py-3 rounded-full text-lg font-bold ' + risk.color;
-        badge.innerHTML = '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-2.5L13.732 4c-.77-.833-1.964-.833-2.732 0L4.082 16.5c-.77.833.192 2.5 1.732 2.5z"/></svg> ' + risk.level + ' Risk (' + risk.score + '/100)';
-        document.getElementById('risk-summary').textContent = risk.level === 'Low' ? 'Your content appears low-risk. Keep up the good practices!' : risk.level === 'Medium' ? 'Some risk factors detected. Review suggestions below.' : 'High copyright risk detected. Review and make changes before uploading.';
-
-        const breakdown = document.getElementById('risk-breakdown');
-        breakdown.innerHTML = risk.reasons.length ? risk.reasons.map(r => '<div class="flex items-start gap-3 p-3 rounded-lg bg-red-50 dark:bg-red-900/20"><svg class="w-5 h-5 text-red-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg><span class="text-sm text-red-700 dark:text-red-300">' + r + '</span></div>').join('') : '<div class="flex items-start gap-3 p-3 rounded-lg bg-green-50 dark:bg-green-900/20"><svg class="w-5 h-5 text-green-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg><span class="text-sm text-green-700 dark:text-green-300">No major risk factors detected based on provided information.</span></div>';
-
-        const fixes = document.getElementById('fix-suggestions');
-        fixes.innerHTML = getSuggestions(risk.level, answers).map(s => '<div class="flex items-start gap-3 p-3 rounded-lg bg-blue-50 dark:bg-blue-900/20"><svg class="w-5 h-5 text-blue-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg><span class="text-sm text-blue-700 dark:text-blue-300">' + s + '</span></div>').join('');
-
-        const checklist = document.getElementById('upload-checklist');
-        checklist.innerHTML = getChecklist(risk.level).map(c => '<label class="flex items-center gap-3 p-3 rounded-lg border border-gray-200 dark:border-gray-700 cursor-pointer"><input type="checkbox" class="w-5 h-5 text-primary"><span class="text-sm">' + c + '</span></label>').join('');
-
-        document.getElementById('copy-report').onclick = function() {
-          const report = buildReport(answers, risk);
-          if (window.appUtils && window.appUtils.copyToClipboard) {
-            window.appUtils.copyToClipboard(report);
-            window.appUtils.showToast('Report copied to clipboard!');
-          } else {
-            navigator.clipboard.writeText(report).then(function() {
-              alert('Report copied to clipboard!');
-            });
-          }
-        };
-
-        document.getElementById('download-report').onclick = function() {
-          const report = buildReport(answers, risk);
-          const blob = new Blob([report], { type: 'text/plain' });
-          const a = document.createElement('a');
-          a.href = URL.createObjectURL(blob);
-          a.download = 'copyright-risk-report.txt';
-          a.click();
-          URL.revokeObjectURL(a.href);
-        };
-      });
-    });
-  })();
-  </script>
-</body>
-</html>
-
-
-
-
-
-
-
- class="font-medium hover:text-primary transition">Tools</a>
-          <a href="../blog/10-youtube-seo-tips.html" class="font-medium hover:text-primary transition">Blog</a>
-          <a href="../about.html" class="font-medium hover:text-primary transition">About</a>
-        </div>
-      </div>
-    </div>
-  </nav>
-
-  <main class="pt-24 pb-16">
-    <div class="container">
-      <div class="max-w-3xl mx-auto">
-        <div class="text-center mb-8">
-          <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-red-100 dark:bg-red-900 text-red-700 dark:text-red-300 text-sm font-semibold mb-4">
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-2.5L13.732 4c-.77-.833-1.964-.833-2.732 0L4.082 16.5c-.77.833.192 2.5 1.732 2.5z"/></svg>
-            Copyright Risk Checker
-          </div>
-          <h1 class="text-3xl md:text-4xl font-bold mb-4">YouTube Copyright Risk Checker</h1>
-          <p class="text-gray-600 dark:text-gray-300 text-lg">Get an educational risk assessment for your video based on the information you provide.</p>
-        </div>
-
-        <div class="bg-amber-50 dark:bg-amber-900/30 border border-amber-200 dark:border-amber-700 rounded-xl p-4 mb-8 text-sm text-amber-800 dark:text-amber-200">
-          <strong>Important Disclaimer:</strong> This tool does not access YouTube Content ID and cannot guarantee copyright safety. It only gives a basic educational risk analysis based on user-provided information. Always consult a legal professional for copyright concerns.
-        </div>
-
-        <div class="tool-workspace">
-          <div class="tool-input-section">
-            <label class="block font-semibold mb-2">YouTube Video URL</label>
-            <input type="text" id="copyright-url" class="input" placeholder="https://www.youtube.com/watch?v=...">
-          </div>
-          <div class="tool-input-section">
-            <label class="block font-semibold mb-2">Video Title / Topic</label>
-            <input type="text" id="copyright-topic" class="input" placeholder="e.g., Top 10 Gaming Moments">
-          </div>
-          <div class="tool-input-section">
-            <label class="block font-semibold mb-2">Description (optional)</label>
-            <textarea id="copyright-description" class="input" rows="3" placeholder="Brief video description..."></textarea>
-          </div>
-          <div class="grid grid-2 gap-4">
-            <div class="tool-input-section">
-              <label class="block font-semibold mb-2">Music Used?</label>
-              <select id="copyright-music" class="input select">
-                <option value="none">No music</option>
-                <option value="royalty-free">Royalty-free with license</option>
-                <option value="youtube-library">YouTube Audio Library</option>
-                <option value="original">Original music</option>
-                <option value="licensed">Licensed music</option>
-                <option value="copyrighted">Copyrighted / unknown source</option>
-              </select>
-            </div>
-            <div class="tool-input-section">
-              <label class="block font-semibold mb-2">Clips / Footage Used?</label>
-              <select id="copyright-clips" class="input select">
-                <option value="none">No third-party clips</option>
-                <option value="own">My own footage</option>
-                <option value="stock">Stock footage with license</option>
-                <option value="short">Short third-party clips (<10s)</option>
-                <option value="long">Long third-party clips</option>
-                <option value="movie">Movie / TV clips</option>
-                <option value="sports">Sports clips</option>
-                <option value="news">News clips</option>
-              </select>
-            </div>
-          </div>
-          <div class="grid grid-2 gap-4">
-            <div class="tool-input-section">
-              <label class="block font-semibold mb-2">Images Used?</label>
-              <select id="copyright-images" class="input select">
-                <option value="own">My own images</option>
-                <option value="royalty-free">Royalty-free images</option>
-                <option value="third-party">Third-party images</option>
-              </select>
-            </div>
-            <div class="tool-input-section">
-              <label class="block font-semibold mb-2">Voiceover Type</label>
-              <select id="copyright-voiceover" class="input select">
-                <option value="original">Original voiceover</option>
-                <option value="ai">AI voiceover</option>
-                <option value="none">No voiceover</option>
-              </select>
-            </div>
-          </div>
-          <div class="space-y-3 mb-6">
-            <label class="flex items-center gap-3 p-3 rounded-lg border border-gray-200 dark:border-gray-700">
-              <input type="checkbox" id="copyright-original" class="w-5 h-5 text-primary">
-              <span class="text-sm">Content is 100% original (my own creation)</span>
-            </label>
-            <label class="flex items-center gap-3 p-3 rounded-lg border border-gray-200 dark:border-gray-700">
-              <input type="checkbox" id="copyright-licensed-music" class="w-5 h-5 text-primary">
-              <span class="text-sm">I have a license for all music used</span>
-            </label>
-            <label class="flex items-center gap-3 p-3 rounded-lg border border-gray-200 dark:border-gray-700">
-              <input type="checkbox" id="copyright-movie-clips" class="w-5 h-5 text-primary">
-              <span class="text-sm">Contains movie / TV / sports / news clips</span>
-            </label>
-            <label class="flex items-center gap-3 p-3 rounded-lg border border-gray-200 dark:border-gray-700">
-              <input type="checkbox" id="copyright-reused" class="w-5 h-5 text-primary">
-              <span class="text-sm">This is reused / repurposed content</span>
-            </label>
-          </div>
-          <button id="check-copyright" class="btn btn-primary w-full text-lg py-3">
-            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-            Check Copyright Risk
-          </button>
-        </div>
-
-        <!-- Results -->
-        <div id="copyright-results" class="mt-8 hidden">
-          <div id="video-preview" class="card mb-6 p-0 overflow-hidden hidden">
-            <img id="copyright-thumbnail" class="w-full aspect-video object-cover" alt="Video thumbnail">
-            <div class="p-4">
-              <p id="copyright-video-id" class="text-sm text-gray-500"></p>
-            </div>
-          </div>
-
-          <div class="card mb-6">
-            <h2 class="text-2xl font-bold mb-4">Copyright Risk Score</h2>
-            <div id="risk-score-display" class="text-center py-6">
-              <div id="risk-badge" class="inline-flex items-center gap-2 px-6 py-3 rounded-full text-lg font-bold"></div>
-              <p id="risk-summary" class="mt-4 text-gray-600 dark:text-gray-300"></p>
-            </div>
-          </div>
-
-          <div class="card mb-6">
-            <h2 class="text-2xl font-bold mb-4">Risk Breakdown</h2>
-            <div id="risk-breakdown" class="space-y-3"></div>
-          </div>
-
-          <div class="card mb-6">
-            <h2 class="text-2xl font-bold mb-4">Safe Fix Suggestions</h2>
-            <div id="fix-suggestions" class="space-y-3"></div>
-          </div>
-
-          <div class="card mb-6">
-            <h2 class="text-2xl font-bold mb-4">YouTube Upload Checklist</h2>
-            <div id="upload-checklist" class="space-y-3"></div>
-          </div>
-
-          <div class="flex gap-4">
-            <button id="copy-report" class="btn btn-secondary flex-1">
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
-              Copy Report
-            </button>
-            <button id="download-report" class="btn btn-outline flex-1">
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-              Download Report
-            </button>
-          </div>
-        </div>
-
-        <!-- FAQ -->
-        <section class="mt-16">
-          <h2 class="text-2xl font-bold mb-6">Frequently Asked Questions</h2>
-          <div class="accordion-item">
-            <button class="accordion-header"><span>Can this tool check YouTube Content ID?</span><svg class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg></button>
-            <div class="accordion-content"><div class="accordion-body"><p>No. This tool does not access YouTube Content ID and cannot perform a real copyright scan. It only provides an educational risk assessment based on the information you enter manually. YouTube Content ID is a proprietary system only available to copyright holders through YouTube's official tools.</p></div></div>
-          </div>
-          <div class="accordion-item">
-            <button class="accordion-header"><span>Is this a real copyright scanner?</span><svg class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg></button>
-            <div class="accordion-content"><div class="accordion-body"><p>No. This is an educational tool to help creators understand common copyright risk factors. It does not scan YouTube, check databases, or provide legally binding advice. Always consult a qualified attorney for copyright questions.</p></div></div>
-          </div>
-          <div class="accordion-item">
-            <button class="accordion-header"><span>Can this guarantee monetization?</span><svg class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg></button>
-            <div class="accordion-content"><div class="accordion-body"><p>No. Copyright claims and monetization decisions are made by YouTube and copyright holders. This tool cannot predict or guarantee monetization status. Use it as a learning resource, not a guarantee.</p></div></div>
-          </div>
-          <div class="accordion-item">
-            <button class="accordion-header"><span>How can I reduce copyright risk?</span><svg class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg></button>
-            <div class="accordion-content"><div class="accordion-body"><ul class="list-disc pl-5 space-y-1"><li>Use entirely original content (footage, music, voiceover)</li><li>Get proper licenses for all third-party assets</li><li>Use the YouTube Audio Library for free music</li><li>Keep third-party clips short and transformative</li><li>Add significant creative value through editing, commentary, or education</li><li>When in doubt, don't use it — create your own</li></ul></div></div>
-          </div>
-        </section>
-
-        <div class="mt-8">
-          <h3 class="font-bold text-lg mb-4">Related Tools</h3>
-          <div class="grid grid-2 gap-4">
-            <a href="seo-score-checker.html" class="card hover-lift"><div class="flex items-center gap-3"><div class="w-10 h-10 rounded-xl bg-cyan-500 text-white flex items-center justify-center"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg></div><div><h4 class="font-semibold">SEO Score Checker</h4><p class="text-sm text-gray-500">Check your video SEO</p></div></div></a>
-            <a href="video-idea-generator.html" class="card hover-lift"><div class="flex items-center gap-3"><div class="w-10 h-10 rounded-xl bg-blue-500 text-white flex items-center justify-center"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg></div><div><h4 class="font-semibold">Video Idea Generator</h4><p class="text-sm text-gray-500">Get video ideas</p></div></div></a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </main>
-
-  <footer class="bg-gray-900 text-white py-12">
-    <div class="container">
-      <div class="grid grid-4 gap-8 mb-12">
-        <div>
-          <a href="../index.html" class="flex items-center gap-2 text-2xl font-extrabold mb-4"><span class="text-primary">Creator</span><span class="text-white">Tools</span><span class="text-accent">AI</span></a>
-          <p class="text-gray-400 text-sm">Free browser-based tools for YouTube creators. No API keys, no signup required.</p>
-        </div>
-        <div>
-          <h4 class="font-bold text-white mb-4">Tools</h4>
-          <div class="flex flex-col gap-2">
-            <a href="../tools/youtube-title-generator.html" class="footer-link">Title Generator</a>
-            <a href="../tools/hashtag-generator.html" class="footer-link">Hashtag Generator</a>
-            <a href="../tools/hook-generator.html" class="footer-link">Hook Generator</a>
-            <a href="../tools/seo-score-checker.html" class="footer-link">SEO Checker</a>
-            <a href="../tools/thumbnail-previewer.html" class="footer-link">Thumbnail Tools</a>
-            <a href="../tools/youtube-copyright-risk-checker.html" class="footer-link">Copyright Checker</a>
-            <a href="../tools/youtube-video-download-guide.html" class="footer-link">Download Guide</a>
-            <a href="../tools/youtube-url-documentary-planner.html" class="footer-link">Documentary Planner</a>
-            <a href="../tools/youtube-copyright-risk-checker.html" class="footer-link">Copyright Checker</a>
-            <a href="../tools/youtube-video-download-guide.html" class="footer-link">Download Guide</a>
-          </div>
-        </div>
-        <div>
-          <h4 class="font-bold text-white mb-4">Company</h4>
-          <div class="flex flex-col gap-2">
-            <a href="../about.html" class="footer-link">About Us</a>
-            <a href="../contact.html" class="footer-link">Contact</a>
-            <a href="../blog/10-youtube-seo-tips.html" class="footer-link">Blog</a>
-          </div>
-        </div>
-        <div>
-          <h4 class="font-bold text-white mb-4">Legal</h4>
-          <div class="flex flex-col gap-2">
-            <a href="../privacy-policy.html" class="footer-link">Privacy Policy</a>
-            <a href="../terms.html" class="footer-link">Terms of Service</a>
-          </div>
-        </div>
-      </div>
-      <div class="border-t border-gray-700 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
-        <p class="text-gray-400 text-sm">© 2026 CreatorTools AI. All rights reserved.</p>
-        <div class="flex gap-4">
-          <a href="#" class="social-icon"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/></svg></a>
-          <a href="#" class="social-icon"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
-          <a href="#" class="social-icon"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"/></svg></a>
-        </div>
-      </div>
-    </div>
-  </footer>
-
-  <script src="../assets/js/app.js" defer></script>
-  <script src="../assets/js/animations.js" defer></script>
-  <script>
-  (function() {
-    'use strict';
-
-    function extractVideoId(url) {
-      const patterns = [
-        /(?:youtube\.com\/watch\?v=|youtu\.be\/|youtube\.com\/embed\/)([^&\s?]+)/,
-        /youtube\.com\/shorts\/([^&\s?]+)/
-      ];
-      for (const p of patterns) {
-        const m = url.match(p);
-        if (m) return m[1];
-      }
-      return null;
-    }
-
-    function getRiskLevel(answers) {
-      let score = 0;
-      const reasons = [];
-
-      if (answers.movieClips || answers.clips === 'movie' || answers.clips === 'sports' || answers.clips === 'news') {
-        score += 40;
-        reasons.push('Contains movie/TV/sports/news clips which carry high copyright risk');
-      }
-      if (answers.reused) {
-        score += 20;
-        reasons.push('Reused/repurposed content may trigger Content ID');
-      }
-      if (answers.music === 'copyrighted' || answers.music === 'none' && answers.licensedMusic === false) {
-        score += 25;
-        reasons.push('Music source is unclear or potentially copyrighted');
-      }
-      if (answers.clips === 'long') {
-        score += 20;
-        reasons.push('Long third-party clips significantly increase risk');
-      }
-      if (answers.clips === 'short') {
-        score += 10;
-        reasons.push('Short third-party clips - lower but still some risk');
-      }
-      if (answers.images === 'third-party') {
-        score += 5;
-        reasons.push('Third-party images used without clear license');
-      }
-      if (answers.voiceover === 'none') {
-        score += 5;
-        reasons.push('No voiceover - content may appear less transformative');
-      }
-
-      if (answers.original) { score = Math.max(0, score - 30); }
-      if (answers.licensedMusic && (answers.music === 'licensed' || answers.music === 'royalty-free')) { score = Math.max(0, score - 15); }
-      if (answers.clips === 'own' || answers.clips === 'none') { score = Math.max(0, score - 20); }
-
-      let level, color;
-      if (score >= 50) { level = 'High'; color = 'bg-red-100 text-red-700 dark:bg-red-900 dark:text-red-300'; }
-      else if (score >= 20) { level = 'Medium'; color = 'bg-yellow-100 text-yellow-700 dark:bg-yellow-900 dark:text-yellow-300'; }
-      else { level = 'Low'; color = 'bg-green-100 text-green-700 dark:bg-green-900 dark:text-green-300'; }
-
-      return { level, color, score: Math.min(100, score), reasons };
-    }
-
-    function getSuggestions(level, answers) {
-      const suggestions = [];
-      if (level === 'High') {
-        suggestions.push('Replace any movie, TV, sports, or news clips with original footage');
-        suggestions.push('Use only royalty-free or properly licensed music from YouTube Audio Library');
-        suggestions.push('Create 100% original content to avoid Content ID matches');
-        suggestions.push('Avoid reusing other creators\' content without permission');
-      } else if (level === 'Medium') {
-        suggestions.push('Add original voiceover and commentary to make content transformative');
-        suggestions.push('Keep any third-party clips under 10 seconds and add value through editing');
-        suggestions.push('Document all licenses for music, footage, and images used');
-        suggestions.push('Consider using entirely original assets for future videos');
-      } else {
-        suggestions.push('Continue creating original content - you\'re on the right track');
-        suggestions.push('Keep records of all licenses and permissions for your assets');
-        suggestions.push('Add clear disclaimers and credits where appropriate');
-      }
-      if (answers.voiceover === 'none') suggestions.push('Adding an original voiceover helps establish transformative use');
-      if (!answers.licensedMusic) suggestions.push('Always use licensed or royalty-free music to be safe');
-      return suggestions;
-    }
-
-    function getChecklist(level) {
-      const items = [];
-      const all = [
-        'All footage is original or properly licensed',
-        'All music is royalty-free or properly licensed',
-        'All images are original or properly licensed',
-        'Voiceover is original commentary',
-        'Third-party clips are short and transformative',
-        'Content adds significant creative value',
-        'Licenses are documented and saved',
-        'No movie, TV, sports, or news clips without permission',
-        'Content is not reused from other channels without significant changes',
-        'Proper attribution given where required',
-        'Video complies with YouTube Community Guidelines',
-        'Monetization eligibility requirements are met'
-      ];
-      if (level === 'High') { items.push(...all); }
-      else if (level === 'Medium') { items.push(...all.slice(0, 8)); }
-      else { items.push(...all.slice(0, 5)); }
-      return items;
-    }
-
-    function buildReport(answers, risk) {
-      const lines = [
-        'CREATORTOOLS AI - COPYRIGHT RISK REPORT',
-        '========================================',
-        'Disclaimer: This is an educational analysis only.',
-        'It does not replace YouTube Content ID or legal advice.',
-        '',
-        'Risk Level: ' + risk.level + ' (' + risk.score + '/100)',
-        '',
-        'Risk Factors:',
-        ...risk.reasons.map(r => '  - ' + r),
-        '',
-        'Safe Fix Suggestions:',
-        ...getSuggestions(risk.level, answers).map(s => '  - ' + s),
-        '',
-        'Upload Checklist:',
-        ...getChecklist(risk.level).map(c => '  [ ] ' + c),
-        '',
-        'Video URL: ' + (answers.url || 'N/A'),
-        'Generated: ' + new Date().toISOString().split('T')[0]
-      ];
-      return lines.join('\n');
-    }
-
-    document.addEventListener('DOMContentLoaded', function() {
-      const checkBtn = document.getElementById('check-copyright');
-      if (!checkBtn) return;
-
-      checkBtn.addEventListener('click', function() {
-        const url = document.getElementById('copyright-url').value.trim();
-        const topic = document.getElementById('copyright-topic').value.trim();
-        const desc = document.getElementById('copyright-description').value.trim();
-        const music = document.getElementById('copyright-music').value;
-        const clips = document.getElementById('copyright-clips').value;
-        const images = document.getElementById('copyright-images').value;
-        const voiceover = document.getElementById('copyright-voiceover').value;
-        const original = document.getElementById('copyright-original').checked;
-        const licensedMusic = document.getElementById('copyright-licensed-music').checked;
-        const movieClips = document.getElementById('copyright-movie-clips').checked;
-        const reused = document.getElementById('copyright-reused').checked;
-
-        const videoId = extractVideoId(url);
-        const preview = document.getElementById('video-preview');
-        if (videoId) {
-          document.getElementById('copyright-thumbnail').src = 'https://img.youtube.com/vi/' + videoId + '/maxresdefault.jpg';
-          document.getElementById('copyright-video-id').textContent = 'Video ID: ' + videoId;
-          preview.classList.remove('hidden');
-        } else if (url) {
-          document.getElementById('copyright-video-id').textContent = 'Could not extract video ID';
-          preview.classList.remove('hidden');
-        } else {
-          preview.classList.add('hidden');
-        }
-
-        const answers = { url, topic, desc, music, clips, images, voiceover, original, licensedMusic, movieClips, reused };
-        const risk = getRiskLevel(answers);
-
-        document.getElementById('copyright-results').classList.remove('hidden');
-        document.getElementById('copyright-results').scrollIntoView({ behavior: 'smooth', block: 'start' });
-
-        const badge = document.getElementById('risk-badge');
-        badge.className = 'inline-flex items-center gap-2 px-6 py-3 rounded-full text-lg font-bold ' + risk.color;
-        badge.innerHTML = '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-2.5L13.732 4c-.77-.833-1.964-.833-2.732 0L4.082 16.5c-.77.833.192 2.5 1.732 2.5z"/></svg> ' + risk.level + ' Risk (' + risk.score + '/100)';
-        document.getElementById('risk-summary').textContent = risk.level === 'Low' ? 'Your content appears low-risk. Keep up the good practices!' : risk.level === 'Medium' ? 'Some risk factors detected. Review suggestions below.' : 'High copyright risk detected. Review and make changes before uploading.';
-
-        const breakdown = document.getElementById('risk-breakdown');
-        breakdown.innerHTML = risk.reasons.length ? risk.reasons.map(r => '<div class="flex items-start gap-3 p-3 rounded-lg bg-red-50 dark:bg-red-900/20"><svg class="w-5 h-5 text-red-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg><span class="text-sm text-red-700 dark:text-red-300">' + r + '</span></div>').join('') : '<div class="flex items-start gap-3 p-3 rounded-lg bg-green-50 dark:bg-green-900/20"><svg class="w-5 h-5 text-green-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg><span class="text-sm text-green-700 dark:text-green-300">No major risk factors detected based on provided information.</span></div>';
-
-        const fixes = document.getElementById('fix-suggestions');
-        fixes.innerHTML = getSuggestions(risk.level, answers).map(s => '<div class="flex items-start gap-3 p-3 rounded-lg bg-blue-50 dark:bg-blue-900/20"><svg class="w-5 h-5 text-blue-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg><span class="text-sm text-blue-700 dark:text-blue-300">' + s + '</span></div>').join('');
-
-        const checklist = document.getElementById('upload-checklist');
-        checklist.innerHTML = getChecklist(risk.level).map(c => '<label class="flex items-center gap-3 p-3 rounded-lg border border-gray-200 dark:border-gray-700 cursor-pointer"><input type="checkbox" class="w-5 h-5 text-primary"><span class="text-sm">' + c + '</span></label>').join('');
-
-        document.getElementById('copy-report').onclick = function() {
-          const report = buildReport(answers, risk);
-          if (window.appUtils && window.appUtils.copyToClipboard) {
-            window.appUtils.copyToClipboard(report);
-            window.appUtils.showToast('Report copied to clipboard!');
-          } else {
-            navigator.clipboard.writeText(report).then(function() {
-              alert('Report copied to clipboard!');
-            });
-          }
-        };
-
-        document.getElementById('download-report').onclick = function() {
-          const report = buildReport(answers, risk);
-          const blob = new Blob([report], { type: 'text/plain' });
-          const a = document.createElement('a');
-          a.href = URL.createObjectURL(blob);
-          a.download = 'copyright-risk-report.txt';
-          a.click();
-          URL.revokeObjectURL(a.href);
-        };
-      });
-    });
-  })();
-  </script>
-</body>
-</html>
-
-
-
-
-
-
-
