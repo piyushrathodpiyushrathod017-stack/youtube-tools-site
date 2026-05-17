@@ -59,10 +59,10 @@
         
         <!-- Desktop Menu -->
         <div class="hide-mobile flex gap-6 items-center">
-          <a href="index.html" class="font-medium hover:text-primary transition">Home</a>
-          <a href="tools.html" class="font-semibold text-primary">Tools</a>
-          <a href="blog/10-youtube-seo-tips.html" class="font-medium hover:text-primary transition">Blog</a>
-          <a href="about.html" class="font-medium hover:text-primary transition">About</a>
+          <a href="index.html" class="font-medium hover:text-primary transition no-underline">Home</a>
+          <a href="tools.html" class="font-semibold text-primary no-underline">Tools</a>
+          <a href="blog/10-youtube-seo-tips.html" class="font-medium hover:text-primary transition no-underline">Blog</a>
+          <a href="about.html" class="font-medium hover:text-primary transition no-underline">About</a>
           
           <button id="theme-toggle" class="p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition">
             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -82,10 +82,10 @@
       <!-- Mobile Menu -->
       <div id="mobile-menu" class="hidden hide-desktop mt-4 pb-4">
         <div class="flex flex-col gap-4">
-          <a href="index.html" class="font-medium hover:text-primary transition">Home</a>
-          <a href="tools.html" class="font-semibold text-primary">Tools</a>
-          <a href="blog/10-youtube-seo-tips.html" class="font-medium hover:text-primary transition">Blog</a>
-          <a href="about.html" class="font-medium hover:text-primary transition">About</a>
+          <a href="index.html" class="font-medium hover:text-primary transition no-underline">Home</a>
+          <a href="tools.html" class="font-semibold text-primary no-underline">Tools</a>
+          <a href="blog/10-youtube-seo-tips.html" class="font-medium hover:text-primary transition no-underline">Blog</a>
+          <a href="about.html" class="font-medium hover:text-primary transition no-underline">About</a>
         </div>
       </div>
     </div>
@@ -96,7 +96,25 @@
     <div class="container">
       <div class="text-center max-w-3xl mx-auto">
         <h1 class="text-4xl md:text-5xl font-extrabold mb-4">All <span class="gradient-text">Creator Tools</span></h1>
-        <p class="text-xl text-gray-600 dark:text-gray-300">15 free browser-based tools to supercharge your YouTube channel. No signup, no API keys, no limits.</p>
+        <p class="text-xl text-gray-600 dark:text-gray-300">Free browser-based tools to supercharge your YouTube channel. No signup, no API keys, no limits.</p>
+        <div class="tool-count-badge">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+          </svg>
+          <span id="tool-count">15</span> Free Tools
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Search Bar -->
+  <section class="py-8 bg-white dark:bg-gray-900 border-b border-gray-100 dark:border-gray-800">
+    <div class="container">
+      <div class="tools-search">
+        <svg class="search-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+        </svg>
+        <input type="text" id="tool-search" class="input" placeholder="Search tools by name or keyword..." autocomplete="off">
       </div>
     </div>
   </section>
@@ -104,13 +122,14 @@
   <!-- SEO & Discovery Tools -->
   <section class="py-16 bg-white dark:bg-gray-900">
     <div class="container">
-      <div class="mb-10">
+      <div class="mb-10 reveal-up">
         <h2 class="text-2xl md:text-3xl font-bold mb-2">SEO & Discovery</h2>
         <p class="text-gray-600 dark:text-gray-300">Optimize your titles, tags, and keywords for better discoverability</p>
       </div>
       
-      <div class="grid grid-4 gap-6">
-        <a href="tools/youtube-title-generator.html" class="tool-card group">
+      <div class="grid grid-4 gap-6" data-category-group="seo">
+        <a href="tools/youtube-title-generator.html" class="tool-card group reveal-up" data-category="seo" style="transition-delay:0ms">
+          <span class="category-badge badge-seo">SEO</span>
           <div class="tool-icon">
             <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" />
@@ -120,7 +139,8 @@
           <p class="text-gray-500 dark:text-gray-400 text-sm">Create catchy, click-worthy YouTube titles instantly with AI-powered templates</p>
         </a>
         
-        <a href="tools/hashtag-generator.html" class="tool-card group">
+        <a href="tools/hashtag-generator.html" class="tool-card group reveal-up" data-category="seo" style="transition-delay:50ms">
+          <span class="category-badge badge-seo">SEO</span>
           <div class="tool-icon bg-gradient-to-br from-pink-500 to-rose-500">
             <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 20l4-16m2 16l4-16M6 9h14M4 15h14" />
@@ -130,7 +150,8 @@
           <p class="text-gray-500 dark:text-gray-400 text-sm">Generate trending hashtags tailored to your niche and audience</p>
         </a>
         
-        <a href="tools/tag-extractor.html" class="tool-card group">
+        <a href="tools/tag-extractor.html" class="tool-card group reveal-up" data-category="seo" style="transition-delay:100ms">
+          <span class="category-badge badge-seo">SEO</span>
           <div class="tool-icon bg-gradient-to-br from-indigo-500 to-purple-500">
             <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 20l4-16m2 16l4-16M6 9h14M4 15h14" />
@@ -140,7 +161,8 @@
           <p class="text-gray-500 dark:text-gray-400 text-sm">Extract relevant tags from any text or video description</p>
         </a>
         
-        <a href="tools/seo-score-checker.html" class="tool-card group">
+        <a href="tools/seo-score-checker.html" class="tool-card group reveal-up" data-category="seo" style="transition-delay:150ms">
+          <span class="category-badge badge-seo">SEO</span>
           <div class="tool-icon bg-gradient-to-br from-amber-500 to-orange-500">
             <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
@@ -150,7 +172,8 @@
           <p class="text-gray-500 dark:text-gray-400 text-sm">Analyze and improve your video's SEO optimization score</p>
         </a>
         
-        <a href="tools/keyword-organizer.html" class="tool-card group">
+        <a href="tools/keyword-organizer.html" class="tool-card group reveal-up" data-category="seo" style="transition-delay:200ms">
+          <span class="category-badge badge-seo">SEO</span>
           <div class="tool-icon bg-gradient-to-br from-green-500 to-emerald-500">
             <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z" />
@@ -166,13 +189,14 @@
   <!-- Content Creation Tools -->
   <section class="py-16 bg-gray-50 dark:bg-gray-800">
     <div class="container">
-      <div class="mb-10">
+      <div class="mb-10 reveal-up">
         <h2 class="text-2xl md:text-3xl font-bold mb-2">Content Creation</h2>
         <p class="text-gray-600 dark:text-gray-300">Generate ideas, write hooks, and format your scripts</p>
       </div>
       
-      <div class="grid grid-4 gap-6">
-        <a href="tools/hook-generator.html" class="tool-card group">
+      <div class="grid grid-4 gap-6" data-category-group="content">
+        <a href="tools/hook-generator.html" class="tool-card group reveal-up" data-category="content" style="transition-delay:0ms">
+          <span class="category-badge badge-content">Content</span>
           <div class="tool-icon bg-gradient-to-br from-purple-500 to-violet-500">
             <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
@@ -182,7 +206,8 @@
           <p class="text-gray-500 dark:text-gray-400 text-sm">Write viral video hooks that grab attention in seconds</p>
         </a>
         
-        <a href="tools/video-idea-generator.html" class="tool-card group">
+        <a href="tools/video-idea-generator.html" class="tool-card group reveal-up" data-category="content" style="transition-delay:50ms">
+          <span class="category-badge badge-content">Content</span>
           <div class="tool-icon bg-gradient-to-br from-blue-500 to-cyan-500">
             <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
@@ -192,7 +217,8 @@
           <p class="text-gray-500 dark:text-gray-400 text-sm">Generate fresh video ideas based on trending topics</p>
         </a>
         
-        <a href="tools/script-formatter.html" class="tool-card group">
+        <a href="tools/script-formatter.html" class="tool-card group reveal-up" data-category="content" style="transition-delay:100ms">
+          <span class="category-badge badge-content">Content</span>
           <div class="tool-icon bg-gradient-to-br from-red-500 to-orange-500">
             <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
@@ -202,7 +228,8 @@
           <p class="text-gray-500 dark:text-gray-400 text-sm">Format and structure your video scripts professionally</p>
         </a>
         
-        <a href="tools/description-formatter.html" class="tool-card group">
+        <a href="tools/description-formatter.html" class="tool-card group reveal-up" data-category="content" style="transition-delay:150ms">
+          <span class="category-badge badge-content">Content</span>
           <div class="tool-icon bg-gradient-to-br from-emerald-500 to-teal-500">
             <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h7" />
@@ -212,7 +239,8 @@
           <p class="text-gray-500 dark:text-gray-400 text-sm">Create well-formatted YouTube descriptions with templates</p>
         </a>
         
-        <a href="tools/youtube-url-documentary-planner.html" class="tool-card group">
+        <a href="tools/youtube-url-documentary-planner.html" class="tool-card group reveal-up" data-category="content" style="transition-delay:200ms">
+          <span class="category-badge badge-content">Content</span>
           <div class="tool-icon bg-gradient-to-br from-amber-500 to-orange-500">
             <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
@@ -228,13 +256,14 @@
   <!-- Shorts & Engagement Tools -->
   <section class="py-16 bg-white dark:bg-gray-900">
     <div class="container">
-      <div class="mb-10">
+      <div class="mb-10 reveal-up">
         <h2 class="text-2xl md:text-3xl font-bold mb-2">Shorts & Engagement</h2>
         <p class="text-gray-600 dark:text-gray-300">Create engaging Shorts content and captions</p>
       </div>
       
-      <div class="grid grid-4 gap-6">
-        <a href="tools/shorts-caption-maker.html" class="tool-card group">
+      <div class="grid grid-4 gap-6" data-category-group="shorts">
+        <a href="tools/shorts-caption-maker.html" class="tool-card group reveal-up" data-category="shorts" style="transition-delay:0ms">
+          <span class="category-badge badge-shorts">Shorts</span>
           <div class="tool-icon bg-gradient-to-br from-rose-500 to-pink-500">
             <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
@@ -250,13 +279,14 @@
   <!-- Thumbnail Tools -->
   <section class="py-16 bg-gray-50 dark:bg-gray-800">
     <div class="container">
-      <div class="mb-10">
+      <div class="mb-10 reveal-up">
         <h2 class="text-2xl md:text-3xl font-bold mb-2">Thumbnail Tools</h2>
         <p class="text-gray-600 dark:text-gray-300">Preview, download, and optimize your thumbnails</p>
       </div>
       
-      <div class="grid grid-4 gap-6">
-        <a href="tools/thumbnail-previewer.html" class="tool-card group">
+      <div class="grid grid-4 gap-6" data-category-group="thumbnail">
+        <a href="tools/thumbnail-previewer.html" class="tool-card group reveal-up" data-category="thumbnail" style="transition-delay:0ms">
+          <span class="category-badge badge-thumbnail">Thumbnail</span>
           <div class="tool-icon bg-gradient-to-br from-amber-500 to-orange-500">
             <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
@@ -266,7 +296,8 @@
           <p class="text-gray-500 dark:text-gray-400 text-sm">Preview how your thumbnail looks on YouTube</p>
         </a>
         
-        <a href="tools/thumbnail-downloader.html" class="tool-card group">
+        <a href="tools/thumbnail-downloader.html" class="tool-card group reveal-up" data-category="thumbnail" style="transition-delay:50ms">
+          <span class="category-badge badge-thumbnail">Thumbnail</span>
           <div class="tool-icon bg-gradient-to-br from-violet-500 to-purple-500">
             <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
@@ -282,13 +313,14 @@
   <!-- Protection & Utility Tools -->
   <section class="py-16 bg-white dark:bg-gray-900">
     <div class="container">
-      <div class="mb-10">
+      <div class="mb-10 reveal-up">
         <h2 class="text-2xl md:text-3xl font-bold mb-2">Protection & Utilities</h2>
         <p class="text-gray-600 dark:text-gray-300">Protect your content and learn about legal options</p>
       </div>
       
-      <div class="grid grid-4 gap-6">
-        <a href="tools/youtube-copyright-risk-checker.html" class="tool-card group">
+      <div class="grid grid-4 gap-6" data-category-group="utility">
+        <a href="tools/youtube-copyright-risk-checker.html" class="tool-card group reveal-up" data-category="utility" style="transition-delay:0ms">
+          <span class="category-badge badge-utility">Utility</span>
           <div class="tool-icon bg-gradient-to-br from-red-500 to-rose-500">
             <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-2.5L13.732 4c-.77-.833-1.964-.833-2.732 0L4.082 16.5c-.77.833.192 2.5 1.732 2.5z" />
@@ -298,7 +330,8 @@
           <p class="text-gray-500 dark:text-gray-400 text-sm">Assess copyright risk factors for your content</p>
         </a>
         
-        <a href="tools/youtube-video-download-guide.html" class="tool-card group">
+        <a href="tools/youtube-video-download-guide.html" class="tool-card group reveal-up" data-category="utility" style="transition-delay:50ms">
+          <span class="category-badge badge-utility">Utility</span>
           <div class="tool-icon bg-gradient-to-br from-blue-500 to-indigo-500">
             <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
@@ -384,5 +417,63 @@
 
   <script src="assets/js/app.js" defer></script>
   <script src="assets/js/animations.js" defer></script>
+  <script>
+    // Tools search/filter
+    (function() {
+      const searchInput = document.getElementById('tool-search');
+      if (!searchInput) return;
+
+      const toolCards = document.querySelectorAll('.tool-card');
+      const noResults = document.createElement('div');
+      noResults.className = 'no-results show';
+      noResults.innerHTML = `
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+        </svg>
+        <h4>No tools found</h4>
+        <p>Try a different search term</p>
+      `;
+
+      // Insert no-results into each grid
+      document.querySelectorAll('[data-category-group]').forEach(grid => {
+        const clone = noResults.cloneNode(true);
+        clone.classList.remove('show');
+        clone.id = 'no-results-' + grid.dataset.categoryGroup;
+        grid.appendChild(clone);
+      });
+
+      // Update tool count
+      function updateCount(count) {
+        const badge = document.getElementById('tool-count');
+        if (badge) badge.textContent = count;
+      }
+
+      searchInput.addEventListener('input', function() {
+        const query = this.value.toLowerCase().trim();
+
+        toolCards.forEach(card => {
+          const title = card.querySelector('h3')?.textContent?.toLowerCase() || '';
+          const desc = card.querySelector('p')?.textContent?.toLowerCase() || '';
+          const badge = card.querySelector('.category-badge')?.textContent?.toLowerCase() || '';
+          const matches = !query || title.includes(query) || desc.includes(query) || badge.includes(query);
+
+          card.classList.toggle('hidden-tool', !matches);
+        });
+
+        // Show/hide no-results per grid
+        document.querySelectorAll('[data-category-group]').forEach(grid => {
+          const gridCards = grid.querySelectorAll('.tool-card:not(.hidden-tool)');
+          const noRes = document.getElementById('no-results-' + grid.dataset.categoryGroup);
+          if (noRes) {
+            noRes.classList.toggle('show', gridCards.length === 0);
+          }
+        });
+
+        // Update visible count
+        const visible = document.querySelectorAll('.tool-card:not(.hidden-tool)').length;
+        updateCount(visible);
+      });
+    })();
+  </script>
 </body>
 </html>

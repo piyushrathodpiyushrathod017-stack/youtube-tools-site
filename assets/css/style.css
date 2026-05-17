@@ -111,7 +111,7 @@ h6 { font-size: 1rem; }
   font-size: 0.95rem;
   cursor: pointer;
   border: none;
-  transition: background-color 0.3s ease, color 0.3s ease;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease, color 0.3s ease;
   text-decoration: none;
 }
 
@@ -175,7 +175,7 @@ h6 { font-size: 1rem; }
   border-radius: 20px;
   padding: 1.5rem;
   box-shadow: var(--shadow-lg);
-  transition: background-color 0.3s ease, color 0.3s ease;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease, color 0.3s ease;
   border: 1px solid var(--border-light);
 }
 
@@ -227,6 +227,10 @@ h6 { font-size: 1rem; }
 
 .input::placeholder {
   color: var(--text-gray);
+}
+
+:root.dark .input::placeholder {
+  color: var(--text-light);
 }
 
 textarea.input {
@@ -418,7 +422,7 @@ textarea.input {
 
 /* Hover Effects */
 .hover-lift {
-  transition: background-color 0.3s ease, color 0.3s ease;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease, color 0.3s ease;
 }
 
 .hover-lift:hover {
@@ -615,7 +619,6 @@ textarea.input {
 .accordion-body {
   background: var(--bg);
   color: var(--text);
-  min-height: 100vh;
   padding: 0 1.25rem 1.25rem;
   color: var(--text-gray);
   line-height: 1.7;
@@ -624,7 +627,6 @@ textarea.input {
 :root.dark .accordion-body {
   background: var(--bg);
   color: var(--text);
-  min-height: 100vh;
   color: var(--text-light);
 }
 
@@ -786,7 +788,9 @@ footer {
   border-radius: 20px;
   padding: 1.5rem;
   border: 1px solid var(--border-light);
-  transition: background-color 0.3s ease, color 0.3s ease;
+  text-decoration: none;
+  display: block;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease, background-color 0.3s ease, color 0.3s ease;
 }
 
 :root.dark .tool-card {
@@ -871,10 +875,7 @@ footer {
 /* Print styles */
 @media print {
   .no-print { display: none; }
-  body {
-  background: var(--bg);
-  color: var(--text);
-  min-height: 100vh; background: white; }
+  body { background: white; color: black; }
 }
 
 /* Selection */
@@ -910,11 +911,191 @@ footer {
   background: var(--primary);
 }
 
+/* Tool Card Enhancements */
+.tool-card:hover .tool-icon {
+  transform: scale(1.1) rotate(-3deg);
+}
+
+.tool-card:hover h3 {
+  color: var(--primary);
+}
+
+.tool-card .tool-icon {
+  transition: transform 0.3s ease;
+}
+
+.tool-card h3 {
+  transition: color 0.3s ease;
+}
+
+/* Search / Filter Bar */
+.tools-search {
+  position: relative;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.tools-search .input {
+  padding-left: 3rem;
+  height: 56px;
+  font-size: 1.05rem;
+  border-radius: 16px;
+  border-width: 2px;
+}
+
+.tools-search .input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px rgba(22, 163, 74, 0.15);
+}
+
+.tools-search .search-icon {
+  position: absolute;
+  left: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-gray);
+  pointer-events: none;
+  width: 24px;
+  height: 24px;
+}
+
+/* Category Badges */
+.category-badge {
+  display: inline-block;
+  padding: 0.3rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 0.75rem;
+}
+
+.badge-seo {
+  background: rgba(22, 163, 74, 0.12);
+  color: var(--primary);
+}
+
+.badge-content {
+  background: rgba(139, 92, 246, 0.12);
+  color: #7c3aed;
+}
+
+.badge-shorts {
+  background: rgba(244, 63, 94, 0.12);
+  color: #e11d48;
+}
+
+.badge-thumbnail {
+  background: rgba(245, 158, 11, 0.12);
+  color: #d97706;
+}
+
+.badge-utility {
+  background: rgba(37, 99, 235, 0.12);
+  color: var(--secondary);
+}
+
+:root.dark .badge-seo {
+  background: rgba(22, 163, 74, 0.2);
+  color: #4ade80;
+}
+
+:root.dark .badge-content {
+  background: rgba(139, 92, 246, 0.2);
+  color: #a78bfa;
+}
+
+:root.dark .badge-shorts {
+  background: rgba(244, 63, 94, 0.2);
+  color: #fb7185;
+}
+
+:root.dark .badge-thumbnail {
+  background: rgba(245, 158, 11, 0.2);
+  color: #fbbf24;
+}
+
+:root.dark .badge-utility {
+  background: rgba(37, 99, 235, 0.2);
+  color: #93c5fd;
+}
+
+/* Tool Count Badge */
+.tool-count-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgba(22, 163, 74, 0.1);
+  color: var(--primary);
+  padding: 0.5rem 1.25rem;
+  border-radius: 9999px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-top: 1rem;
+}
+
+:root.dark .tool-count-badge {
+  background: rgba(22, 163, 74, 0.2);
+  color: #4ade80;
+}
+
+/* No Results State */
+.no-results {
+  display: none;
+  text-align: center;
+  padding: 3rem 1rem;
+  color: var(--text-gray);
+  grid-column: 1 / -1;
+}
+
+.no-results.show {
+  display: block;
+}
+
+.no-results svg {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 1rem;
+  opacity: 0.4;
+}
+
+.no-results h4 {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+  color: var(--text-dark);
+}
+
+:root.dark .no-results h4 {
+  color: var(--text-white);
+}
+
+/* Card filter hide */
+.tool-card.hidden-tool {
+  display: none;
+}
+
+/* Section reveal improvements */
+.reveal-up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.6s ease;
+}
+
+.reveal-up.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
+}
+
+section[id] {
+  scroll-margin-top: 5rem;
 }
 

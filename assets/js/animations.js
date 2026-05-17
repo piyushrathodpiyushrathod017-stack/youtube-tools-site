@@ -293,14 +293,28 @@
     });
   }
 
-  // Initialize staggered animations on load
+  // Initialize staggered animations on load (skips reveal-up elements)
   setTimeout(() => {
     if (document.querySelector('.grid-4')) {
-      staggerAnimation('.grid-4 > *', 80);
+      const items = document.querySelectorAll('.grid-4 > *:not(.reveal-up)');
+      if (items.length) staggerAnimationForNodes(items, 80);
     }
     if (document.querySelector('.grid-3')) {
-      staggerAnimation('.grid-3 > *', 100);
+      const items = document.querySelectorAll('.grid-3 > *:not(.reveal-up)');
+      if (items.length) staggerAnimationForNodes(items, 100);
     }
   }, 300);
+
+  function staggerAnimationForNodes(items, delay = 100) {
+    items.forEach((item, index) => {
+      item.style.opacity = '0';
+      item.style.transform = 'translateY(20px)';
+      setTimeout(() => {
+        item.style.transition = 'all 0.5s ease';
+        item.style.opacity = '1';
+        item.style.transform = 'translateY(0)';
+      }, index * delay);
+    });
+  }
 
 })();
